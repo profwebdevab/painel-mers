@@ -25,6 +25,8 @@ Cada número da página tem fonte e data ao lado, com link.
 
 ## Regras duras de dados
 
+- Toda data citada no repositório e no painel vem entre aspas duplas, no formato "XX/XX/XXXX".
+
 Estas regras são o coração do painel e têm testes automatizados
 (`tests/test_collect.py`):
 
