@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel MERS-CoV — acompanhamento de surtos</title>
+<meta name="description" content="Painel público de acompanhamento de MERS-CoV: casos confirmados oficiais separados de relatos da imprensa, com fonte e data em cada número.">
+<style>
+  :root{
+    --bg:#0b1220; --panel:#111c2e; --panel2:#16233a; --border:#263650;
+    --text:#e8eef4; --muted:#a9b8c6; --accent:#ffb020; --red:#ff4d4d;
+    --orange:#ff8a3d; --official:#35d07f; --media:#ffd166; --hist:#7d94b8;
+    --link:#7cc4ff; --focus:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    font-size:15px;line-height:1.45}
+  a{color:var(--link)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:3px solid var(--focus);outline-offset:2px}
+  header{padding:16px 20px 10px;border-bottom:2px solid var(--border)}
+  header h1{margin:0 0 4px;font-size:26px;letter-spacing:.2px}
+  header h1 .mers{color:var(--red)}
+  .objective{margin:0;color:var(--muted);max-width:1100px}
+  .meta-line{margin-top:8px;display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:13px}
+  .disclaimer{display:inline-block;background:#3a2b10;color:#ffd98a;border:1px solid #8a6a1f;
+    border-radius:6px;padding:2px 8px;font-weight:600}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;
+    padding:12px 20px 4px}
+  .kpi{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+  .kpi .value{font-size:30px;font-weight:800;line-height:1.1}
+  .kpi .label{color:var(--muted);font-size:13px}
+  .kpi .src{font-size:12px;color:var(--muted);margin-top:4px}
+  .kpi.red .value{color:var(--red)} .kpi.orange .value{color:var(--orange)}
+  .kpi.green .value{color:var(--official)} .kpi.hist .value{color:var(--hist)}
+  main{display:grid;grid-template-columns:320px 1fr 390px;gap:12px;padding:12px 20px 20px;
+    align-items:start}
+  section.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;
+    padding:12px 14px;margin-bottom:12px}
+  section.card h2{margin:0 0 8px;font-size:17px}
+  section.card h3{margin:14px 0 6px;font-size:15px}
+  .muted{color:var(--muted)} .small{font-size:13px}
+  #map{width:100%;height:auto;display:block;background:#0e1626;border:1px solid var(--border);border-radius:10px;cursor:grab;touch-action:none}
+    .legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:13px;color:var(--muted)}
+  .dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:5px}
+  .outbreak-btn{display:block;width:100%;text-align:left;background:var(--panel2);
+    border:1px solid var(--border);border-left:5px solid var(--red);border-radius:8px;
+    color:var(--text);padding:9px 11px;margin-bottom:8px;cursor:pointer;font:inherit}
+  .outbreak-btn:hover{border-color:var(--accent)}
+  .outbreak-btn .nums{font-weight:700}
+  .outbreak-btn .where{color:var(--muted);font-size:13px}
+  .controls{display:flex;gap:8px;margin:8px 0;flex-wrap:wrap}
+  .controls input[type="search"],.controls select{flex:1;min-width:120px;background:var(--bg);
+    color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px;font:inherit}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{padding:5px 6px;border-bottom:1px solid var(--border);text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  tr.recon td{color:var(--accent);font-style:italic}
+  tr.total td{font-weight:800;border-top:2px solid var(--border)}
+  .timeline{list-style:none;margin:0;padding:0}
+  .timeline li{border-left:3px solid var(--orange);padding:4px 0 10px 12px;position:relative}
+  .timeline .date{font-weight:700;color:var(--accent);font-size:13px}
+  .signal{border:1px solid var(--border);border-radius:8px;padding:9px 11px;margin-bottom:8px;
+    background:var(--panel2)}
+  .signal h4{margin:0 0 4px;font-size:14.5px;font-weight:600}
+  .signal h4 a{color:var(--text);text-decoration:none}
+  .signal h4 a:hover{text-decoration:underline}
+  .badge{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700;
+    margin-right:6px;vertical-align:1px}
+  .badge.official{background:#0f3d26;color:#7fe6b0;border:1px solid var(--official)}
+  .badge.awaiting{background:#3a2f10;color:#ffd98a;border:1px solid var(--media)}
+  .badge.confirmed{background:#123a4d;color:#9adfff;border:1px solid #35a7d0}
+  .chips{margin-top:5px;display:flex;flex-wrap:wrap;gap:6px}
+  .chip{background:var(--bg);border:1px solid var(--border);border-radius:999px;
+    padding:1px 9px;font-size:12.5px}
+  .chip.warn{color:#ffd98a;border-color:#8a6a1f}
+  .filter-btn{background:var(--panel2);color:var(--text);border:1px solid var(--border);
+    border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13px}
+  .filter-btn[aria-pressed="true"]{background:var(--accent);color:#1a1205;font-weight:700}
+  canvas.chart{width:100%;height:auto;display:block}
+  .corrections li{margin-bottom:8px}
+  footer{padding:0 20px 24px;color:var(--muted);font-size:13px}
+  .error{background:#3d1414;border:1px solid var(--red);border-radius:8px;padding:10px 12px}
+  @media (max-width:1100px){
+    main{display:flex;flex-direction:column}
+    #col-center{order:1;width:100%}
+    #col-left{order:2;width:100%}
+    #col-right{order:3;width:100%}
+    #map{width:100%;height:auto;display:block;background:#0e1626;border:1px solid var(--border);border-radius:10px;cursor:grab;touch-action:none}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Painel <span class="mers">MERS-CoV</span> — acompanhamento de surtos</h1>
+  <p class="objective"><strong>O que é isto:</strong> um painel público, no modelo dos painéis
+  de acompanhamento de surtos, que mostra os casos <strong>confirmados por fonte oficial</strong>
+  separados dos <strong>relatos da imprensa</strong> (incluindo suspeitos ainda sem confirmação).
+  Oficial e mídia nunca são somados. Todo número tem fonte e data ao lado. Ausência de relato
+  aparece como “sem relato”, nunca como zero.</p>
+  <div class="meta-line">
+    <span>Última coleta automática: <strong id="last-collection">carregando…</strong></span>
+    <span>Baseline oficial curado até: <strong id="baseline-date">carregando…</strong></span>
+    <span class="disclaimer">Não é fonte oficial de saúde. Para decisões, use OMS e autoridades locais.</span>
+  </div>
+</header>
+
+<div class="kpis" id="kpis" aria-label="Totais principais"></div>
+
+<main>
+  <div id="col-left">
+    <section class="card" aria-labelledby="h-current">
+      <h2 id="h-current">Surtos atuais acompanhados (oficial)</h2>
+      <p class="small muted">Somente confirmados por informe oficial. Toque em um surto para
+      centralizar o mapa.</p>
+      <div id="outbreak-list"></div>
+    </section>
+
+    <section class="card" aria-labelledby="h-hist">
+      <h2 id="h-hist">Histórico por país (desde 2012)</h2>
+      <p class="small muted">Acumulado oficial da OMS. Não some com os surtos atuais:
+      os casos atuais de China, Arábia Saudita e Catar já estão dentro deste acumulado.</p>
+      <div class="controls">
+        <input type="search" id="country-search" placeholder="Buscar país…" aria-label="Buscar país">
+        <select id="country-sort" aria-label="Ordenar países">
+          <option value="cases-desc">Mais casos</option>
+          <option value="deaths-desc">Mais mortes</option>
+          <option value="name-asc">Nome (A–Z)</option>
+        </select>
+      </div>
+      <div id="country-table"></div>
+    </section>
+  </div>
+
+  <div id="col-center">
+    <section class="card" aria-labelledby="h-map">
+      <h2 id="h-map">Mapa</h2>
+      <canvas id="map" width="1000" height="520" role="img" aria-label="Mapa-múndi plano de surtos atuais e histórico de MERS-CoV. Arraste para mover, role para ampliar."></canvas>
+      <div class="legend">
+        <span><span class="dot" style="background:#ff4d4d"></span>Surto atual (confirmado oficial)</span>
+        <span><span class="dot" style="background:#7d94b8"></span>Histórico acumulado desde 2012</span>
+        <span>Tamanho do círculo ∝ raiz quadrada dos casos.</span>
+      </div>
+      <div class="controls">
+        <button type="button" class="filter-btn" id="toggle-hist" aria-pressed="true">
+          Ocultar camada histórica</button>
+        <button type="button" class="filter-btn" id="focus-urumqi">
+          Centralizar em Urumqi</button>
+        <button type="button" class="filter-btn" id="focus-world">
+          Ver o mundo</button>
+      </div>
+      <p class="small muted">O ponto histórico da China fica na capital e representa o acumulado
+      do país (4 casos desde 2012, incluindo os 3 atuais de Urumqi e 1 importado em 2015).
+      O ponto vermelho de Urumqi é o surto atual. São leituras diferentes do mesmo fato —
+      nunca some as duas camadas.</p>
+    </section>
+
+    <section class="card corrections" aria-labelledby="h-fix">
+      <h2 id="h-fix">Como este painel corrige as falhas dos painéis existentes</h2>
+      <ul>
+        <li><strong>Open Outbreak</strong> exibia números extraídos errados na tabela
+        (mortes “175 216”, 9 confirmados), coluna oficial vazia apesar de existir informe
+        da OMS, “hospitalizados 3” quando o correto é 1 recuperado, 1 internado em melhora
+        e 1 morto, “suspeitos 0” confundindo ausência de relato com zero, e contatos da
+        China aparecendo na página da Arábia Saudita. <em>Aqui:</em> número só entra com
+        padrão estrito junto à palavra-chave, teto de sanidade e mortes ≤ confirmados;
+        número reprovado vira “relato sem número confiável”. A coluna oficial é o baseline
+        curado da OMS, sempre preenchida. Situação dos pacientes vem do informe, não de
+        extração. Ausência é “sem relato”. Cada sinal carrega o próprio local.</li>
+        <li><strong>OMS</strong> mostra só confirmados oficiais, sem sinais precoces da
+        imprensa, sem foco no surto atual por cidade, com o acumulado desde 2012 dominando
+        a tela e sem linha do tempo do surto. <em>Aqui:</em> o surto atual vem primeiro,
+        com cidade, contatos e linha do tempo; relatos da imprensa aparecem em seção
+        própria, com selo de status; o histórico fica em camada separada e desligável.</li>
+        <li><strong>Avicena</strong> é uma foto estática de 20/12/2026, sem feed automático
+        visível, sem suspeitos e sem linha do tempo, com o histórico dominando.
+        <em>Aqui:</em> coleta automática a cada 30 minutos (GitHub Actions), com data da
+        última coleta e estado de cada fonte visíveis na página, suspeitos relatados com
+        selo “aguardando confirmação oficial” e linha do tempo do surto.</li>
+      </ul>
+      <h3>Regras de dados</h3>
+      <ul>
+        <li>Oficial e mídia nunca somados; mídia nunca entra nos totais principais.</li>
+        <li>Ausência de relato = “sem relato”, nunca zero.</li>
+        <li>Todo número exibido tem fonte e data ao lado, com link.</li>
+        <li>Extração automática só com padrão estrito junto a confirmados/suspeitos/mortes,
+        teto de 1.000 por relato, rejeição de anos e percentuais, mortes ≤ confirmados.</li>
+        <li>Quebras por país reconciliam com o total; a diferença conhecida de 4 mortes
+        aparece em linha explícita na tabela, em vez de ser escondida.</li>
+        <li>Relato da imprensa nasce “aguardando confirmação oficial”; quando fonte oficial
+        publica sobre o mesmo local, o relato é marcado “confirmado por fonte oficial”
+        sem apagar o original.</li>
+      </ul>
+    </section>
+  </div>
+
+  <div id="col-right">
+    <section class="card" aria-labelledby="h-urumqi">
+      <h2 id="h-urumqi">Surto de Urumqi em detalhe (oficial)</h2>
+      <div id="urumqi-detail"></div>
+      <h3>Linha do tempo</h3>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section class="card" aria-labelledby="h-signals">
+      <h2 id="h-signals">Sinais recentes — imprensa x oficial</h2>
+      <p class="small muted">Coleta automática de feeds (OMS, ECDC e notícias em vários
+      idiomas). Relato da imprensa não é caso confirmado e não entra em nenhum total.</p>
+      <div class="controls" role="group" aria-label="Filtrar sinais">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos</button>
+        <button type="button" class="filter-btn" data-filter="official" aria-pressed="false">Oficiais</button>
+        <button type="button" class="filter-btn" data-filter="awaiting" aria-pressed="false">Aguardando confirmação</button>
+        <button type="button" class="filter-btn" data-filter="confirmed" aria-pressed="false">Confirmados depois</button>
+      </div>
+      <div id="signals-list"></div>
+      <p class="small muted" id="sources-status"></p>
+    </section>
+
+    <section class="card" aria-labelledby="h-charts">
+      <h2 id="h-charts">Gráficos</h2>
+      <h3>Casos históricos por país (10 maiores + outros)</h3>
+      <canvas class="chart" id="chart-countries" width="720" height="430"
+        aria-label="Gráfico de barras dos casos históricos por país"></canvas>
+      <p class="small muted">Barras em escala de raiz quadrada para leitura (a Arábia Saudita
+      concentra a maioria dos casos); os valores reais estão escritos ao lado de cada barra.</p>
+      <h3>Informes oficiais de 2026 — confirmados acumulados nos surtos acompanhados</h3>
+      <canvas class="chart" id="chart-2026" width="720" height="300"
+        aria-label="Gráfico dos informes oficiais de 2026"></canvas>
+      <p class="small muted">Cada ponto é a data de publicação do informe oficial, não a data
+      de início dos sintomas. Os 8 casos da Arábia Saudita ocorreram ao longo de 2026 e foram
+      informados em conjunto.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p><strong>Fontes do baseline oficial:</strong> <span id="footer-sources"></span></p>
+  <p>Painel público e gratuito, hospedado como site estático. Coleta automática por
+  GitHub Actions a cada 30 minutos (o agendamento do GitHub pode atrasar). Números de
+  imprensa são relatos, não confirmações. Em caso de divergência, vale a fonte oficial
+  linkada ao lado de cada número.</p>
+</footer>
+
+<script>
+"use strict";
+
+function esc(value) {
+  return String(value == null ? "" : value)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+function fmtDate(iso) {
+  if (!iso) return "sem data";
+  var d = new Date(iso);
+  if (isNaN(d.getTime())) return "sem data";
+  var dd = String(d.getUTCDate()).padStart(2, "0");
+  var mm = String(d.getUTCMonth() + 1).padStart(2, "0");
+  return dd + "/" + mm + "/" + d.getUTCFullYear();
+}
+function fmtDateTime(iso) {
+  if (!iso) return "sem registro";
+  var d = new Date(iso);
+  if (isNaN(d.getTime())) return "sem registro";
+  var hh = String(d.getHours()).padStart(2, "0");
+  var mi = String(d.getMinutes()).padStart(2, "0");
+  return fmtDate(iso) + " " + hh + ":" + mi + " (hora local)";
+}
+function fmtNum(n) {
+  return n == null ? "sem relato" : Number(n).toLocaleString("pt-BR");
+}
+function srcLine(name, url, dateIso) {
+  return 'Fonte: <a href="' + esc(url) + '" target="_blank" rel="noopener">' +
+    esc(name) + "</a> · " + fmtDate(dateIso);
+}
+
+var state = { official: null, signals: [], meta: null, map: null,
+              histLayer: null, signalFilter: "all" };
+
+function renderKpis() {
+  var o = state.official;
+  var current = o.current_outbreaks;
+  var confirmed = current.reduce(function (s, x) { return s + x.confirmed; }, 0);
+  var deaths = current.reduce(function (s, x) { return s + x.deaths; }, 0);
+  var urumqi = current.filter(function (x) { return x.id === "urumqi-cn-2026"; })[0];
+  var hist = o.historical_totals;
+  var html = "";
+  html += '<div class="kpi red"><div class="value">' + fmtNum(confirmed) + '</div>' +
+    '<div class="label">Confirmados oficiais nos surtos atuais acompanhados (2026)</div>' +
+    '<div class="src">' + srcLine("informes da OMS", hist.source_url, o.baseline_date) + "</div></div>";
+  html += '<div class="kpi orange"><div class="value">' + fmtNum(deaths) + '</div>' +
+    '<div class="label">Mortes oficiais nos surtos atuais acompanhados (2026)</div>' +
+    '<div class="src">' + srcLine("informes da OMS", hist.source_url, o.baseline_date) + "</div></div>";
+  html += '<div class="kpi green"><div class="value">' + fmtNum(urumqi.contacts_total) + '</div>' +
+    '<div class="label">Contatos sob observação em Urumqi (' +
+    fmtNum(urumqi.contacts_completed_observation) + " concluíram 14 dias até " +
+    fmtDate(urumqi.contacts_completed_as_of) + ", sem casos secundários)</div>" +
+    '<div class="src">' + srcLine(urumqi.source_name, urumqi.source_url, urumqi.source_date) + "</div></div>";
+  html += '<div class="kpi hist"><div class="value">' + fmtNum(hist.cases) + " / " +
+    fmtNum(hist.deaths) + '</div>' +
+    '<div class="label">Histórico desde 2012: casos / mortes em ' + hist.countries +
+    " países (acumulado, não somar com o atual)</div>" +
+    '<div class="src">' + srcLine(hist.source_name, hist.source_url, hist.source_date) + "</div></div>";
+  document.getElementById("kpis").innerHTML = html;
+}
+
+function renderOutbreaks() {
+  var html = state.official.current_outbreaks.map(function (x) {
+    var extra = "";
+    if (x.contacts_total != null) {
+      extra = "<br>Contatos sob observação: " + fmtNum(x.contacts_total);
+    } else {
+      extra = "<br>Contatos: sem relato no informe";
+    }
+    return '<button type="button" class="outbreak-btn" data-lat="' + x.lat +
+      '" data-lng="' + x.lng + '">' +
+      '<span class="where">' + esc(x.label) + "</span><br>" +
+      '<span class="nums">' + fmtNum(x.confirmed) + " confirmados · " +
+      fmtNum(x.deaths) + " morte(s)</span>" + extra +
+      '<br><span class="where">' + srcLine(x.source_name, x.source_url, x.source_date) +
+      "</span></button>";
+  }).join("");
+  document.getElementById("outbreak-list").innerHTML = html;
+  Array.prototype.forEach.call(
+    document.querySelectorAll(".outbreak-btn"), function (btn) {
+      btn.addEventListener("click", function () {
+        if (state.map) {
+          state.map.setView([Number(btn.dataset.lat), Number(btn.dataset.lng)], 5);
+          document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+    });
+}
+
+function renderCountries() {
+  if (!state.official) return;
+  var query = document.getElementById("country-search").value.trim().toLowerCase();
+  var sort = document.getElementById("country-sort").value;
+  var rows = state.official.historical_by_country.slice();
+  if (sort === "cases-desc") rows.sort(function (a, b) { return b.cases - a.cases; });
+  if (sort === "deaths-desc") rows.sort(function (a, b) { return b.deaths - a.deaths; });
+  if (sort === "name-asc") rows.sort(function (a, b) { return a.country.localeCompare(b.country, "pt-BR"); });
+  var visible = rows.filter(function (r) {
+    return !query || r.country.toLowerCase().indexOf(query) !== -1;
+  });
+  var recon = state.official.reconciliation;
+  var hist = state.official.historical_totals;
+  var html = "<table><thead><tr><th>País</th><th>Casos</th><th>Mortes</th></tr></thead><tbody>";
+  visible.forEach(function (r) {
+    html += "<tr><td>" + esc(r.country) + "</td><td>" + fmtNum(r.cases) +
+      "</td><td>" + fmtNum(r.deaths) + "</td></tr>";
+  });
+  if (!visible.length) {
+    html += '<tr><td colspan="3">Nenhum país encontrado para esta busca.</td></tr>';
+  }
+  html += '<tr class="total"><td>Soma da tabela por país (' + hist.countries +
+    " países)</td><td>" + fmtNum(recon.cases_by_country_sum) + "</td><td>" +
+    fmtNum(recon.deaths_by_country_sum) + "</td></tr>";
+  html += '<tr class="recon"><td colspan="3">Diferença de reconciliação entre tabela ' +
+    "por país e total OMS: " + fmtNum(recon.deaths_difference) + " mortes " +
+    "(total OMS: " + fmtNum(hist.deaths) + "). " + esc(recon.note) + "</td></tr>";
+  html += '<tr class="total"><td>Total OMS desde 2012</td><td>' + fmtNum(hist.cases) +
+    "</td><td>" + fmtNum(hist.deaths) + "</td></tr>";
+  html += "</tbody></table>";
+  html += '<p class="small muted">' + srcLine(hist.source_name, hist.source_url, hist.source_date) + "</p>";
+  document.getElementById("country-table").innerHTML = html;
+}
+
+
+function renderMap() {
+  var canvas = document.getElementById("map");
+  var ctx = canvas.getContext("2d");
+  var view = { lat: 28, lng: 55, scale: canvas.width / 360 };
+  var showHist = true;
+  function project(lat, lng) {
+    return [canvas.width / 2 + (lng - view.lng) * view.scale,
+            canvas.height / 2 - (lat - view.lat) * view.scale];
+  }
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = "#0e1626"; ctx.fillRect(0, 0, canvas.width, canvas.height);
+    (state.world || []).forEach(function (ct) {
+      ct.rings.forEach(function (ring) {
+        ctx.beginPath();
+        ring.forEach(function (p, i) {
+          var q = project(p[1], p[0]);
+          if (i === 0) ctx.moveTo(q[0], q[1]); else ctx.lineTo(q[0], q[1]);
+        });
+        ctx.closePath();
+        ctx.fillStyle = "#1b2c47"; ctx.fill();
+        ctx.strokeStyle = "#35507a"; ctx.lineWidth = 0.7; ctx.stroke();
+      });
+    });
+    if (showHist) {
+      state.official.historical_by_country.forEach(function (r) {
+        var q = project(r.lat, r.lng);
+        ctx.beginPath();
+        ctx.arc(q[0], q[1], Math.max(3, Math.sqrt(r.cases) * 0.55), 0, 7);
+        ctx.fillStyle = "rgba(125,148,184,0.55)"; ctx.fill();
+        ctx.strokeStyle = "#7d94b8"; ctx.stroke();
+      });
+    }
+    state.official.current_outbreaks.forEach(function (x) {
+      var q = project(x.lat, x.lng);
+      ctx.beginPath();
+      ctx.arc(q[0], q[1], Math.max(8, Math.sqrt(x.confirmed) * 5), 0, 7);
+      ctx.fillStyle = "rgba(255,77,77,0.75)"; ctx.fill();
+      ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.6; ctx.stroke();
+      ctx.fillStyle = "#e8eef4"; ctx.font = "bold 15px system-ui";
+      ctx.fillText(x.label.split(" (")[0], q[0] + 13, q[1] + 5);
+    });
+  }
+  state.map = { setView: function (latlng, zoom) {
+    view.lat = latlng[0]; view.lng = latlng[1];
+    view.scale = canvas.width / 360 * Math.pow(2, (zoom || 3) - 3);
+    draw();
+  }};
+  var drag = null;
+  canvas.addEventListener("pointerdown", function (e) {
+    drag = { x: e.clientX, y: e.clientY, lat: view.lat, lng: view.lng };
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener("pointermove", function (e) {
+    if (!drag) return;
+    var rect = canvas.getBoundingClientRect();
+    var kx = canvas.width / rect.width;
+    view.lng = drag.lng - (e.clientX - drag.x) * kx / view.scale;
+    view.lat = drag.lat + (e.clientY - drag.y) * kx / view.scale;
+    draw();
+  });
+  canvas.addEventListener("pointerup", function () { drag = null; });
+  canvas.addEventListener("wheel", function (e) {
+    e.preventDefault();
+    view.scale = Math.min(40, Math.max(canvas.width / 360,
+      view.scale * (e.deltaY < 0 ? 1.2 : 0.83)));
+    draw();
+  }, { passive: false });
+  document.getElementById("toggle-hist").addEventListener("click", function () {
+    showHist = !showHist;
+    this.setAttribute("aria-pressed", String(showHist));
+    this.textContent = showHist ? "Ocultar camada histórica" : "Mostrar camada histórica";
+    draw();
+  });
+  document.getElementById("focus-urumqi").addEventListener("click", function () {
+    state.map.setView([43.83, 87.62], 5);
+  });
+  document.getElementById("focus-world").addEventListener("click", function () {
+    view.lat = 28; view.lng = 55; view.scale = canvas.width / 360; draw();
+  });
+  draw();
+}
+
+function renderUrumqi() {
+  var x = state.official.current_outbreaks.filter(function (o) {
+    return o.id === "urumqi-cn-2026";
+  })[0];
+  var html = "<table><tbody>" +
+    "<tr><td>Confirmados</td><td>" + fmtNum(x.confirmed) + "</td></tr>" +
+    "<tr><td>Mortes</td><td>" + fmtNum(x.deaths) + "</td></tr>" +
+    "<tr><td>Recuperados</td><td>" + fmtNum(x.recovered) + "</td></tr>" +
+    "<tr><td>Internados em melhora</td><td>" + fmtNum(x.hospitalized_improving) + "</td></tr>" +
+    "<tr><td>Contatos identificados</td><td>" + fmtNum(x.contacts_total) +
+    " (" + fmtNum(x.contacts_close) + " próximos, incluindo " +
+    fmtNum(x.contacts_health_workers) + " profissionais de saúde)</td></tr>" +
+    "<tr><td>Contatos que concluíram 14 dias até " + fmtDate(x.contacts_completed_as_of) +
+    "</td><td>" + fmtNum(x.contacts_completed_observation) + "</td></tr>" +
+    "<tr><td>Casos secundários</td><td>" + fmtNum(x.secondary_cases) +
+    " (relatado pela OMS, não é ausência de relato)</td></tr>" +
+    "</tbody></table>" +
+    '<p class="small"><strong>Fonte da infecção:</strong> ' + esc(x.source_of_infection) + ".</p>" +
+    '<p class="small"><strong>Genética:</strong> ' + esc(x.genetics) + ".</p>" +
+    '<p class="small muted">Notificado à OMS em ' + fmtDate(x.notified_to_who) + ". " +
+    srcLine(x.source_name, x.source_url, x.source_date) + "</p>";
+  document.getElementById("urumqi-detail").innerHTML = html;
+
+  document.getElementById("timeline").innerHTML =
+    state.official.urumqi_timeline.map(function (event) {
+      return '<li><span class="date">' + fmtDate(event.date) + "</span><br>" +
+        esc(event.event) + "</li>";
+    }).join("");
+}
+
+function signalBadge(signal) {
+  if (signal.tier === "official") {
+    return '<span class="badge official">Oficial</span>';
+  }
+  if (signal.status === "confirmed_by_official") {
+    return '<span class="badge confirmed">Relatado e depois confirmado por fonte oficial</span>';
+  }
+  return '<span class="badge awaiting">Relatado, aguardando confirmação oficial</span>';
+}
+
+function signalNumbers(signal) {
+  var n = signal.numbers || {};
+  if (!signal.numbers_reliable) {
+    return '<span class="chip warn">relato sem número confiável (número extraído reprovado nas regras de sanidade)</span>';
+  }
+  var chips = [];
+  if (n.confirmed != null) chips.push('<span class="chip">' + fmtNum(n.confirmed) + " confirmados relatados</span>");
+  if (n.suspected != null) chips.push('<span class="chip">' + fmtNum(n.suspected) + " suspeitos relatados</span>");
+  if (n.deaths != null) chips.push('<span class="chip">' + fmtNum(n.deaths) + " morte(s) relatada(s)</span>");
+  if (!chips.length) {
+    chips.push('<span class="chip">sem número relatado (não é zero)</span>');
+  }
+  return chips.join("");
+}
+
+function renderSignals() {
+  if (!state.official) return;
+  var list = state.signals.filter(function (s) {
+    if (state.signalFilter === "official") return s.tier === "official";
+    if (state.signalFilter === "awaiting") {
+      return s.tier === "media" && s.status !== "confirmed_by_official";
+    }
+    if (state.signalFilter === "confirmed") {
+      return s.status === "confirmed_by_official";
+    }
+    return true;
+  }).slice(0, 40);
+
+  if (!list.length) {
+    document.getElementById("signals-list").innerHTML =
+      '<p class="muted">Sem relato nesta categoria até a última coleta. ' +
+      "Isso significa ausência de relato, não zero casos.</p>";
+    return;
+  }
+  document.getElementById("signals-list").innerHTML = list.map(function (s) {
+    var confirmedBy = "";
+    if (s.confirmed_by) {
+      confirmedBy = '<div class="small muted">Confirmação oficial posterior: ' +
+        '<a href="' + esc(s.confirmed_by.url) + '" target="_blank" rel="noopener">' +
+        esc(s.confirmed_by.source_name) + "</a> · " +
+        fmtDate(s.confirmed_by.published_at) + "</div>";
+    }
+    return '<article class="signal">' + signalBadge(s) +
+      (s.location_label ? '<span class="chip">' + esc(s.location_label) + "</span>" : "") +
+      '<h4><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' +
+      esc(s.title) + "</a></h4>" +
+      '<div class="small muted">' + esc(s.source_name) +
+      (s.source_domain ? " (" + esc(s.source_domain) + ")" : "") + " · " +
+      fmtDate(s.published_at) + "</div>" +
+      '<div class="chips">' + signalNumbers(s) + "</div>" + confirmedBy +
+      "</article>";
+  }).join("");
+}
+
+function renderSourcesStatus() {
+  var el = document.getElementById("sources-status");
+  if (!state.meta || !state.meta.sources) {
+    el.textContent = "Estado das fontes: sem registro de coleta ainda.";
+    return;
+  }
+  var parts = state.meta.sources.map(function (s) {
+    return esc(s.source) + ": " + (s.ok ? "ok (" + s.signals_found + " sinais)" : "falhou");
+  });
+  el.innerHTML = "<strong>Fontes na última coleta:</strong> " + parts.join(" · ") +
+    ". Falha de uma fonte não apaga dados nem derruba as outras.";
+}
+
+function drawBarChart() {
+  var canvas = document.getElementById("chart-countries");
+  var ctx = canvas.getContext("2d");
+  var rows = state.official.historical_by_country.slice()
+    .sort(function (a, b) { return b.cases - a.cases; });
+  var top = rows.slice(0, 10);
+  var others = rows.slice(10).reduce(function (s, r) { return s + r.cases; }, 0);
+  top.push({ country: "Outros (" + (rows.length - 10) + " países)", cases: others });
+  var W = canvas.width, H = canvas.height;
+  var labelW = 210, valueW = 70, topPad = 8, rowH = (H - topPad * 2) / top.length;
+  var maxSqrt = Math.sqrt(top[0].cases);
+  ctx.clearRect(0, 0, W, H);
+  ctx.font = "20px system-ui, sans-serif";
+  top.forEach(function (r, i) {
+    var y = topPad + i * rowH;
+    var barW = (W - labelW - valueW) * (Math.sqrt(r.cases) / maxSqrt);
+    ctx.fillStyle = "#a9b8c6";
+    ctx.textAlign = "right";
+    ctx.fillText(r.country, labelW - 10, y + rowH * 0.68);
+    ctx.fillStyle = i === 0 ? "#ff8a3d" : "#7d94b8";
+    ctx.fillRect(labelW, y + 4, Math.max(barW, 2), rowH - 10);
+    ctx.fillStyle = "#e8eef4";
+    ctx.textAlign = "left";
+    ctx.fillText(fmtNum(r.cases), labelW + Math.max(barW, 2) + 8, y + rowH * 0.68);
+  });
+}
+
+function drawSeriesChart() {
+  var canvas = document.getElementById("chart-2026");
+  var ctx = canvas.getContext("2d");
+  var points = state.official.official_reports_2026;
+  var W = canvas.width, H = canvas.height;
+  var padL = 50, padR = 30, padT = 30, padB = 55;
+  var maxY = Math.max.apply(null, points.map(function (p) { return p.cumulative_tracked; })) * 1.25;
+  function x(i) { return padL + (W - padL - padR) * (points.length === 1 ? 0.5 : i / (points.length - 1)); }
+  function y(v) { return H - padB - (H - padT - padB) * (v / maxY); }
+  ctx.clearRect(0, 0, W, H);
+  ctx.strokeStyle = "#263650"; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.moveTo(padL, padT); ctx.lineTo(padL, H - padB);
+  ctx.lineTo(W - padR, H - padB); ctx.stroke();
+  ctx.strokeStyle = "#ff4d4d"; ctx.lineWidth = 3;
+  ctx.beginPath();
+  points.forEach(function (p, i) {
+    if (i === 0) ctx.moveTo(x(i), y(p.cumulative_tracked));
+    else ctx.lineTo(x(i), y(p.cumulative_tracked));
+  });
+  ctx.stroke();
+  ctx.font = "19px system-ui, sans-serif";
+  points.forEach(function (p, i) {
+    ctx.fillStyle = "#ff4d4d";
+    ctx.beginPath(); ctx.arc(x(i), y(p.cumulative_tracked), 6, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#e8eef4"; ctx.textAlign = "center";
+    ctx.fillText(String(p.cumulative_tracked) + " (+" + p.new_confirmed + ")",
+                 x(i), y(p.cumulative_tracked) - 14);
+    ctx.fillStyle = "#a9b8c6";
+    ctx.fillText(fmtDate(p.date), x(i), H - padB + 26);
+  });
+}
+
+function fetchJson(path) {
+  return fetch(path, { cache: "no-cache" }).then(function (response) {
+    if (!response.ok) throw new Error(path + " HTTP " + response.status);
+    return response.json();
+  });
+}
+
+Promise.allSettled([
+  fetchJson("data/official.json"),
+  fetchJson("data/signals.json"),
+  fetchJson("data/meta.json"),
+  fetchJson("data/world.json")
+]).then(function (results) {
+  if (results[0].status !== "fulfilled") {
+    document.getElementById("kpis").innerHTML =
+      '<div class="error">Não foi possível carregar data/official.json. ' +
+      "Sirva a pasta por HTTP (por exemplo, python3 -m http.server) ou publique no " +
+      "GitHub Pages; abrir o arquivo direto do disco bloqueia a leitura dos dados.</div>";
+    return;
+  }
+  state.official = results[0].value;
+  state.signals = results[1].status === "fulfilled"
+    ? (results[1].value.signals || []) : [];
+  state.meta = results[2].status === "fulfilled" ? results[2].value : null;
+  state.world = results[3] && results[3].status === "fulfilled" ? results[3].value.countries : [];
+
+  document.getElementById("baseline-date").textContent =
+    fmtDate(state.official.baseline_date);
+  document.getElementById("last-collection").textContent = state.meta
+    ? fmtDateTime(state.meta.last_collection_at)
+    : "sem registro (coletor ainda não rodou)";
+  document.getElementById("footer-sources").innerHTML =
+    state.official.sources.map(function (s) {
+      return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' +
+        esc(s.name) + "</a> (" + fmtDate(s.date) + ")";
+    }).join(" · ");
+
+  renderKpis();
+  renderOutbreaks();
+  renderCountries();
+  try {
+    renderMap();
+  } catch (err) {
+    document.getElementById("map").innerHTML =
+      '<p class="error">Mapa indisponível (biblioteca de mapas não carregou). ' +
+      "Os números, a lista de locais e os sinais abaixo continuam válidos.</p>";
+  }
+  renderUrumqi();
+  renderSignals();
+  renderSourcesStatus();
+  drawBarChart();
+  drawSeriesChart();
+});
+
+document.getElementById("country-search").addEventListener("input", renderCountries);
+document.getElementById("country-sort").addEventListener("change", renderCountries);
+Array.prototype.forEach.call(document.querySelectorAll("[data-filter]"), function (btn) {
+  btn.addEventListener("click", function () {
+    state.signalFilter = btn.dataset.filter;
+    Array.prototype.forEach.call(document.querySelectorAll("[data-filter]"), function (b) {
+      b.setAttribute("aria-pressed", String(b === btn));
+    });
+    renderSignals();
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+{
+  "baseline_date": "2026-12-20",
+  "current_outbreaks": [
+    {
+      "city": "Urumqi",
+      "confirmed": 3,
+      "contacts_close": 124,
+      "contacts_completed_as_of": "2026-12-16",
+      "contacts_completed_observation": 281,
+      "contacts_health_workers": 81,
+      "contacts_total": 367,
+      "country": "China",
+      "deaths": 1,
+      "genetics": "sequenciamento do caso fatal: MERS-CoV clado B, linhagem 5, 99,87% de similaridade com sequências de camelos do Cazaquistão coletadas em 12/2025; similaridade genética, sozinha, não prova a origem",
+      "hospitalized_improving": 1,
+      "id": "urumqi-cn-2026",
+      "label": "Urumqi, Xinjiang, China",
+      "lat": 43.83,
+      "lng": 87.62,
+      "notified_to_who": "2026-12-18",
+      "recovered": 1,
+      "secondary_cases": 0,
+      "source_date": "2026-12-20",
+      "source_name": "OMS — Disease Outbreak News (MERS, China)",
+      "source_of_infection": "desconhecida; sem viagem para fora de Urumqi nos 14 dias anteriores aos sintomas e sem contato relatado com camelos ou produtos de camelo; sem ligação epidemiológica identificada entre os 3 casos",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+      "who_report_date": "2026-12-20"
+    },
+    {
+      "city": null,
+      "confirmed": 8,
+      "contacts_total": null,
+      "country": "Arábia Saudita",
+      "deaths": 1,
+      "hospitalized_improving": null,
+      "id": "saudi-arabia-2026",
+      "label": "Arábia Saudita (casos esporádicos em 2026)",
+      "lat": 24.71,
+      "lng": 46.68,
+      "period": "01/01/2026 a 05/10/2026, em seis localidades, sem ligação epidemiológica entre os casos",
+      "recovered": null,
+      "source_date": "2026-10-15",
+      "source_name": "OMS — Disease Outbreak News (MERS, Arábia Saudita)",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia",
+      "who_report_date": "2026-10-15"
+    },
+    {
+      "city": null,
+      "confirmed": 2,
+      "contacts_total": null,
+      "country": "Catar",
+      "deaths": 0,
+      "hospitalized_improving": null,
+      "id": "qatar-2026",
+      "label": "Catar (2 casos em 2026)",
+      "lat": 25.29,
+      "lng": 51.53,
+      "period": "casos confirmados em 08/2026; primeiros casos do país desde 2022",
+      "recovered": null,
+      "source_date": "2026-11-13",
+      "source_name": "OMS — Disease Outbreak News (MERS, Catar)",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626",
+      "who_report_date": "2026-11-13"
+    }
+  ],
+  "historical_by_country": [
+    {
+      "cases": 2233,
+      "country": "Arábia Saudita",
+      "deaths": 870,
+      "lat": 24.71,
+      "lng": 46.68
+    },
+    {
+      "cases": 186,
+      "country": "Coreia do Sul",
+      "deaths": 36,
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    {
+      "cases": 94,
+      "country": "Emirados Árabes Unidos",
+      "deaths": 12,
+      "lat": 24.45,
+      "lng": 54.38
+    },
+    {
+      "cases": 30,
+      "country": "Catar",
+      "deaths": 10,
+      "lat": 25.29,
+      "lng": 51.53
+    },
+    {
+      "cases": 28,
+      "country": "Jordânia",
+      "deaths": 12,
+      "lat": 31.95,
+      "lng": 35.93
+    },
+    {
+      "cases": 26,
+      "country": "Omã",
+      "deaths": 8,
+      "lat": 23.59,
+      "lng": 58.41
+    },
+    {
+      "cases": 6,
+      "country": "Irã",
+      "deaths": 2,
+      "lat": 35.69,
+      "lng": 51.39
+    },
+    {
+      "cases": 5,
+      "country": "Reino Unido",
+      "deaths": 3,
+      "lat": 51.51,
+      "lng": -0.13
+    },
+    {
+      "cases": 4,
+      "country": "China",
+      "deaths": 1,
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    {
+      "cases": 4,
+      "country": "França",
+      "deaths": 1,
+      "lat": 48.86,
+      "lng": 2.35
+    },
+    {
+      "cases": 4,
+      "country": "Kuwait",
+      "deaths": 2,
+      "lat": 29.38,
+      "lng": 47.99
+    },
+    {
+      "cases": 3,
+      "country": "Tunísia",
+      "deaths": 1,
+      "lat": 36.81,
+      "lng": 10.18
+    },
+    {
+      "cases": 3,
+      "country": "Alemanha",
+      "deaths": 2,
+      "lat": 52.52,
+      "lng": 13.41
+    },
+    {
+      "cases": 3,
+      "country": "Tailândia",
+      "deaths": 0,
+      "lat": 13.76,
+      "lng": 100.5
+    },
+    {
+      "cases": 2,
+      "country": "Argélia",
+      "deaths": 1,
+      "lat": 36.75,
+      "lng": 3.06
+    },
+    {
+      "cases": 2,
+      "country": "Áustria",
+      "deaths": 1,
+      "lat": 48.21,
+      "lng": 16.37
+    },
+    {
+      "cases": 2,
+      "country": "Holanda",
+      "deaths": 0,
+      "lat": 52.37,
+      "lng": 4.9
+    },
+    {
+      "cases": 2,
+      "country": "Líbano",
+      "deaths": 0,
+      "lat": 33.89,
+      "lng": 35.5
+    },
+    {
+      "cases": 2,
+      "country": "Malásia",
+      "deaths": 0,
+      "lat": 3.14,
+      "lng": 101.69
+    },
+    {
+      "cases": 2,
+      "country": "Filipinas",
+      "deaths": 0,
+      "lat": 14.6,
+      "lng": 120.98
+    },
+    {
+      "cases": 2,
+      "country": "Estados Unidos",
+      "deaths": 0,
+      "lat": 38.9,
+      "lng": -77.04
+    },
+    {
+      "cases": 1,
+      "country": "Egito",
+      "deaths": 0,
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    {
+      "cases": 1,
+      "country": "Grécia",
+      "deaths": 1,
+      "lat": 37.98,
+      "lng": 23.73
+    },
+    {
+      "cases": 1,
+      "country": "Itália",
+      "deaths": 0,
+      "lat": 41.9,
+      "lng": 12.5
+    },
+    {
+      "cases": 1,
+      "country": "Bahrein",
+      "deaths": 0,
+      "lat": 26.23,
+      "lng": 50.58
+    },
+    {
+      "cases": 1,
+      "country": "Turquia",
+      "deaths": 0,
+      "lat": 39.93,
+      "lng": 32.86
+    },
+    {
+      "cases": 1,
+      "country": "Iêmen",
+      "deaths": 0,
+      "lat": 15.37,
+      "lng": 44.19
+    }
+  ],
+  "historical_totals": {
+    "cases": 2649,
+    "countries": 27,
+    "deaths": 967,
+    "period": "desde 2012, até 20/12/2026",
+    "source_date": "2026-12-20",
+    "source_name": "OMS — painel MERS-CoV",
+    "source_url": "https://data.who.int/dashboards/mers/cases"
+  },
+  "note": "Baseline oficial curado a partir de informes da OMS. Somente casos confirmados por fonte oficial entram aqui. Sinais de imprensa vivem em data/signals.json e nunca são somados a estes totais.",
+  "official_reports_2026": [
+    {
+      "cumulative_tracked": 8,
+      "date": "2026-10-15",
+      "label": "Informe OMS — Arábia Saudita",
+      "new_confirmed": 8
+    },
+    {
+      "cumulative_tracked": 10,
+      "date": "2026-11-13",
+      "label": "Informe OMS — Catar",
+      "new_confirmed": 2
+    },
+    {
+      "cumulative_tracked": 13,
+      "date": "2026-12-20",
+      "label": "Informe OMS — China (Urumqi)",
+      "new_confirmed": 3
+    }
+  ],
+  "reconciliation": {
+    "cases_by_country_sum": 2649,
+    "deaths_by_country_sum": 963,
+    "deaths_difference": 4,
+    "note": "Diferença de reconciliação entre tabela por país e total OMS: 4 mortes. A tabela por país da OMS soma 963 mortes contra 967 no total geral. Parte da diferença é conhecida: para a Coreia do Sul, a tabela por país registra 36 mortes, enquanto o escritório regional da OMS registra 38 no surto de 2015. Este painel exibe a diferença em vez de escondê-la ou inventar um país para fechar a conta."
+  },
+  "sources": [
+    {
+      "date": "2026-12-20",
+      "name": "OMS — Disease Outbreak News: MERS, China",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "OMS — painel MERS-CoV (casos)",
+      "url": "https://data.who.int/dashboards/mers/cases"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "ECDC — evento MERS-CoV, atualizações periódicas",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2012-EIP-00049"
+    }
+  ],
+  "urumqi_timeline": [
+    {
+      "date": "2026-11-17",
+      "event": "Internação do caso 2 (mulher, mais de 80 anos) com febre e tosse, em Urumqi."
+    },
+    {
+      "date": "2026-11-19",
+      "event": "Internação do caso 3 (mulher, mais de 70 anos), no mesmo hospital do caso 2, em andar diferente."
+    },
+    {
+      "date": "2026-11-21",
+      "event": "Internação do caso 1 (homem, 50 a 59 anos) com calafrios, dores musculares, febre e tosse."
+    },
+    {
+      "date": "2026-11-30",
+      "event": "Sequenciamento metagenômico de amostra do caso 1 detecta sequências de MERS-CoV."
+    },
+    {
+      "date": "2026-12-02",
+      "event": "Morte do caso 3, após falência de múltiplos órgãos."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "Sequenciamento de amostra do caso 2 detecta sequências de MERS-CoV."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Confirmação laboratorial nacional do caso 1."
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Confirmação laboratorial (RT-qPCR) do caso 3, após a morte."
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Confirmação laboratorial do caso 2. Até esta data, 281 dos 367 contatos concluíram 14 dias de observação, sem casos secundários."
+    },
+    {
+      "date": "2026-12-18",
+      "event": "China notifica oficialmente os 3 casos à OMS."
+    },
+    {
+      "date": "2026-12-20",
+      "event": "OMS publica o informe do surto (Disease Outbreak News): 3 confirmados, 1 morte, 1 recuperado, 1 internado em melhora, 367 contatos, fonte desconhecida."
+    }
+  ]
+}

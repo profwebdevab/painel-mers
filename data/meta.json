@@ -1,0 +1,57 @@
+{
+  "last_collection_at": "2026-12-23T13:39:46.099781+00:00",
+  "status": "ok",
+  "sources": [
+    {
+      "source": "OMS — Disease Outbreak News (API OData)",
+      "ok": true,
+      "signals_found": 3,
+      "error": null
+    },
+    {
+      "source": "ECDC (taxonomia 1505)",
+      "ok": true,
+      "signals_found": 2,
+      "error": null
+    },
+    {
+      "source": "ECDC (taxonomia 1307)",
+      "ok": true,
+      "signals_found": 0,
+      "error": null
+    },
+    {
+      "source": "Google News (pt)",
+      "ok": true,
+      "signals_found": 35,
+      "error": null
+    },
+    {
+      "source": "Google News (en)",
+      "ok": true,
+      "signals_found": 77,
+      "error": null
+    },
+    {
+      "source": "Google News (es)",
+      "ok": true,
+      "signals_found": 97,
+      "error": null
+    },
+    {
+      "source": "Google News (de)",
+      "ok": true,
+      "signals_found": 30,
+      "error": null
+    },
+    {
+      "source": "Google News (fr)",
+      "ok": true,
+      "signals_found": 38,
+      "error": null
+    }
+  ],
+  "signals_total": 197,
+  "signals_official": 10,
+  "signals_media": 187
+}
