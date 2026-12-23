@@ -47,7 +47,7 @@ MAX_PLAUSIBLE_PER_REPORT = 1000  # teto de sanidade por relato
 # Fontes
 # ---------------------------------------------------------------------------
 
-# Filtro no título: sem ele, o informe do Catar (13/11/2026) ficava fora dos
+# Filtro no título: sem ele, o informe do Catar ("13/11/2026") ficava fora dos
 # 100 itens mais recentes da API e nunca entrava no painel.
 WHO_ODA_URL = (
     "https://www.who.int/api/news/diseaseoutbreaknews"
@@ -418,10 +418,15 @@ def parse_date(value: str | None) -> str | None:
     return None
 
 
+def quote_dates(text: str) -> str:
+    # Regra do repositório: toda data citada vem entre aspas duplas.
+    return re.sub(r'(?<!")(\b\d{2}/\d{2}/\d{4}\b)(?!")', r'"\1"', text)
+
+
 def make_signal(title: str, url: str, published_at: str | None,
                 source_name: str, source_url: str | None,
                 body_for_extraction: str, collected_at: str) -> dict | None:
-    title = re.sub(r"\s+", " ", strip_html(title)).strip()
+    title = quote_dates(re.sub(r"\s+", " ", strip_html(title)).strip())
     if not title or not url:
         return None
     if not mentions_mers(title + " " + body_for_extraction):

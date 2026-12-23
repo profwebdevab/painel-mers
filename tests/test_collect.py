@@ -232,3 +232,11 @@ class TestDedupeLocations(unittest.TestCase):
              "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626"},
         ]
         self.assertEqual(len(collect.dedupe(signals)), 2)
+
+
+class TestQuoteDates(unittest.TestCase):
+    def test_dates_get_double_quotes(self):
+        self.assertEqual(collect.quote_dates("caso em 20/12/2026 confirmado"),
+                         'caso em "20/12/2026" confirmado')
+        self.assertEqual(collect.quote_dates('ja citado "20/12/2026"'),
+                         'ja citado "20/12/2026"')

@@ -11,7 +11,7 @@ Cada número da página tem fonte e data ao lado, com link.
 ## O que ele mostra
 
 - **Surtos atuais acompanhados (oficial):** somente casos confirmados por informe
-  oficial. Baseline curado até 20/12/2026: Urumqi, China (3 confirmados, 1 morte,
+  oficial. Baseline curado até "20/12/2026": Urumqi, China (3 confirmados, 1 morte,
   367 contatos), Arábia Saudita em 2026 (8 confirmados, 1 morte) e Catar em 2026
   (2 confirmados, 0 mortes relatadas no informe).
 - **Sinais recentes:** coleta automática de feeds da OMS (Disease Outbreak News),
@@ -19,7 +19,7 @@ Cada número da página tem fonte e data ao lado, com link.
   Relatos da imprensa — incluindo suspeitos — aparecem com selo de status e
   **nunca entram nos totais**.
 - **Histórico desde 2012:** acumulado oficial da OMS por país (2.649 casos,
-  967 mortes, 27 países até 20/12/2026), em camada separada e desligável no mapa.
+  967 mortes, 27 países até "20/12/2026"), em camada separada e desligável no mapa.
 - **Linha do tempo do surto de Urumqi** e gráficos (países históricos e informes
   oficiais de 2026).
 
@@ -77,7 +77,7 @@ Estas regras são o coração do painel e têm testes automatizados
 
 ### Avicena (MERS Tracker)
 
-- Foto estática de 20/12/2026, sem feed automático visível.
+- Foto estática de "20/12/2026", sem feed automático visível.
   → Coleta a cada 30 minutos, com data da última coleta e estado de cada
   fonte visíveis na página.
 - Sem suspeitos e sem linha do tempo; histórico domina.
