@@ -1,7 +1,139 @@
 {
-  "generated_at": "2026-12-24T15:00:31.532481+00:00",
+  "generated_at": "2026-12-24T20:48:40.679755+00:00",
   "note": "Sinais de imprensa e informes oficiais, sempre separados. Ausência de número = sem relato confiável, nunca zero. Números de mídia não entram nos totais oficiais.",
   "signals": [
+    {
+      "id": "29cbcfc3e331a4c7",
+      "title": "Middle East respiratory syndrome (MERS) - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTi1mM0FsQVRGdUFWN2NrWVRRakxHLWNNOGFCbDZJSzl0T1ltUFJraWwzZFVIM29KcGI0ZVFQcThWcDJhVTM0dERFZllabUVGOWdTY291b0IwUkt2MjNTM0djNVRzb0M0SE1IMGt6UEw0b1VUSzZDalNtZlBIenJBUlpzUXk0RFlTVGt3SXJHOW9MeEhGb3RFZDFYbmtOVHNBbkp5NnNtNA?oc=5",
+      "source_name": "World Health Organization (WHO)",
+      "source_domain": "www.who.int",
+      "tier": "official",
+      "status": "official",
+      "published_at": "2026-12-24T20:47:15+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": null,
+      "location_label": null,
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": null
+    },
+    {
+      "id": "5105aa5e7892afad",
+      "title": "China confirma três casos de coronavírus Mers-CoV após mais de dez anos sem registros - RomaNews.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWjFLaEVnU0d6anUzTDZ5WmtSOTdGTzFHUHcxNFQtTk1DTHpTb3lCbGFIMHRoejRqSVhlYlA0UVJ0a1JDRDJTbURQWWlISF96cWwtcV9EeDVKbXZJcFVYUmVlcmtHQVJNVnQtcVFkV3V6LVpwZncwUFdYT09JVWFkY3h1M3UySzJkQVlGNlFZY0RhczNDRlhaT2ZiNzRUWVRJTTNWTjE0SjhmTFZULXJ5VVJUUEdkbG52T21vZzlvWlZqUQ?oc=5",
+      "source_name": "RomaNews.com.br",
+      "source_domain": "www.romanews.com.br",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-24T20:22:54+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
+    },
+    {
+      "id": "c1ac8f1ee6902a52",
+      "title": "OMS confirma 3 casos de Coronavirus MERS en China; esto sabemos de su transmisión y síntomas - Nación321",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeGRRbmZnVERvVHVWakx2aTZVU1VyOXdaemFtTG9aeUlXZ2ZvWkctbnQyZmlJQWxXaldISWhKRUZwVlJ2MzRIVnZ4bHBkVTJ1TmNjYk5paXN6MWhwVTduWkRLckFKeE1nd0hxTGpPZnNQUHZZdGFadVpESzltMW1aRVhHS0JWM3BlaWdTV2Jzd3d6VEFMeEJGbVdscDNaTE45a3VFb2s1b2g4aWJIT3JhRWcwUWI3ck1na2JmQmJEZTVpNkRJN2RWa28tQllZM2JBUGdSMlFvZkhCcFE?oc=5",
+      "source_name": "Nación321",
+      "source_domain": "www.nacion321.com",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-24T19:18:50+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
+    },
+    {
+      "id": "5c71dc35013c18b0",
+      "title": "Coronavirus MERS-CoV: investigan el origen de nuevos contagios en China - Criterio Hidalgo",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGp2MExKVXVxRS1CX0dZdDRGQ1hBY0ZiVy1RYmRCZDJiSnIzaF9ZaFR1bkdpT0phMkJpQ3puVTQtNVd4MEdGU29KajdtVTg5ZVVjczlQN1h2OHpjT3NCeFpQd2stc1dYY19ldjdYNUpRY3E3aHRQcUF3R014N2s4V3BwZWpDMERWXzZqbUJFZzVRWEdKTGRheFc3djF0SzBZRGJZaVRvSk9wRHdrT0Zlem5fOEp3Rjg?oc=5",
+      "source_name": "Criterio Hidalgo",
+      "source_domain": "criteriohidalgo.com",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-24T18:08:54+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
+    },
+    {
+      "id": "9e5d86fb9941777d",
+      "title": "MERS-CoV en Chine : ce nouveau coronavirus inquiète l'OMS, le Dr Gérald Kierzek explique les risques réels - Doctissimo",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZlRPNFg4a0NWOEJUZ0djclJKTWRWUzBjZm5vaTlQRFdvNlZHOVhxYi1iWEprUDNzTnVsZ2pyRXFaTFZOVTc1T3ZxTjV6eXJKdTY5bTRyQ090SjdxTGNQc1ZxODgyWTV1eDlZMVU0N19IWXNBUUNDQXJ2OG91cS1ibnBlV1dlSmFITVNLbTF6cXhJT3ZFZmU3dFVSWUZoTFlGcE5iNm1xYjlrVndXN0lrVTlYa1NHZ2dxY283RFA1Y05TcXk0ZFd0aGZCMldzS05yOVRkSGIyWWg4bDFCeFhuNk82OFl1TjZlMXRCVA?oc=5",
+      "source_name": "Doctissimo",
+      "source_domain": "www.doctissimo.fr",
+      "tier": "media",
+      "status": "reported_awaiting_official_confirmation",
+      "published_at": "2026-12-24T16:56:35+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": null,
+      "location_label": null,
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": null
+    },
+    {
+      "id": "fddbed537da07271",
+      "title": "MERS-CoV : le Vietnam reste épargné mais renforce sa vigilance sanitaire - Vietnam+ (VietnamPlus)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSDRxaEpkQmtMbzMzUk5pS1M4ekExSUY4Z3Z2WDM3bnhfQ2hIeHQzazk1WFRrMndvZTdkVjZUQ09JOHZ3eGM2b09IZjdiVGNBQWlOTXIwNlNlUnJWdlMwd2c1c0VFNUl3NlFTN3BYanBvT1o0Q0RSc1N0THlhNU9HdkM2NjE5cTJXTVplMFlHZjdjbW5jd2dKTENWY3NGNU1SdnRrcGVqOEtxZkJVU3p2aw?oc=5",
+      "source_name": "Vietnam+ (VietnamPlus)",
+      "source_domain": "fr.vietnamplus.vn",
+      "tier": "media",
+      "status": "reported_awaiting_official_confirmation",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": null,
+      "location_label": null,
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": null
+    },
     {
       "id": "5254d3774e2a80c7",
       "title": "China registra três casos de Mers-CoV pela primeira vez desde 2015; uma mulher morre - Blog do Rodrigo Ferraz",
@@ -11,7 +143,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-24T14:36:55+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -35,7 +167,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-24T14:26:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -52,14 +184,14 @@
     },
     {
       "id": "72a9c84faa47f9e2",
-      "title": "MERS-CoV en China: qué es y cuáles son sus síntomas - laverdad.com.mx",
+      "title": "MERS-CoV en China: qué es y cuáles son sus síntomas - La Verdad de Tamaulipas",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VcW1FOC1xLUVRc1JaNE9qN3BsTko2VmdfUnYwVEtaa1NpSDJnZkRRVWpCdGZEb1UtQXdDVGxOcXhWQklsOHRDd2JMbVlFWHZ2bEl3bE9FWlZsZEh2dEtJbUFJZjdTZG4yNi04WkcxYlBvV3c?oc=5",
-      "source_name": "laverdad.com.mx",
+      "source_name": "La Verdad de Tamaulipas",
       "source_domain": "laverdad.com.mx",
       "tier": "media",
       "status": "confirmed_by_official",
-      "published_at": "2026-12-24T14:01:13+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "published_at": "2026-12-24T14:21:01+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -75,24 +207,28 @@
       }
     },
     {
-      "id": "29cbcfc3e331a4c7",
-      "title": "Middle East respiratory syndrome (MERS) - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTi1mM0FsQVRGdUFWN2NrWVRRakxHLWNNOGFCbDZJSzl0T1ltUFJraWwzZFVIM29KcGI0ZVFQcThWcDJhVTM0dERFZllabUVGOWdTY291b0IwUkt2MjNTM0djNVRzb0M0SE1IMGt6UEw0b1VUSzZDalNtZlBIenJBUlpzUXk0RFlTVGt3SXJHOW9MeEhGb3RFZDFYbmtOVHNBbkp5NnNtNA?oc=5",
-      "source_name": "World Health Organization (WHO)",
-      "source_domain": "www.who.int",
-      "tier": "official",
-      "status": "official",
-      "published_at": "2026-12-24T13:47:46+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
-      "location_key": null,
-      "location_label": null,
+      "id": "d9c9f77b6bed7db1",
+      "title": "Este video no muestra medidas tomadas por casos de MERS-CoV en China - Mala Espina",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUW94YU80OXh6T01TWU5DVXJDSThmTXJaMm5xZEJxUEV1Y3hiTDUyaUVtbXM3SEd2UGE4LWQ4dHZLdklfTnBtRGRKaWFJSjY4clJFT2hHcnZBYUJtWnpiX3Vwb2dwcWZnbWZ2ZW9qeWJmREtMSHRHRnNTZVdfbWV1ckp5WGJUbld1SFNQUlNCTGZ4SWZzeVlQVFlyUGtUSF9ZbVh5bEFpYmhvWnJpekU4NVcwcmlwZ3dWdFZfd3BBN1N1bExMeHIzVzB5YW5DZm9mY1Y2QnF3SmRiNG9IUW9ncHdZeExDb1N4RGNab2cwcElvN2NwYWZIdGRSeVVXQkFQZ3R3aQ?oc=5",
+      "source_name": "Mala Espina",
+      "source_domain": "www.malaespinacheck.cl",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-24T13:50:11+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
       "numbers": {
         "confirmed": null,
         "suspected": null,
         "deaths": null
       },
       "numbers_reliable": true,
-      "confirmed_by": null
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
     },
     {
       "id": "3fe05c30c12a212c",
@@ -103,7 +239,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-24T13:40:46+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -127,7 +263,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T13:37:15+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -147,7 +283,27 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T13:33:44+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": null,
+      "location_label": null,
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": null
+    },
+    {
+      "id": "49005140ac2cd56e",
+      "title": "¿Es el MERS-CoV tan contagioso como el virus que causa la Covid-19? - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObHhESjRhOHY5WktoVnVsU0FUWENHaWRobUZKczg2T0tGNzE2Z0djT3dIc3JtVU9OZFJTRE9ULWxUTDQ3TWNoVlJzeEhJUkF5VFBaVTBhX1ZnTGxCa2pZdnRGWjl1V3FNanhzYzJqYWhkXzJhX1NXZmJUTVVaRUJHUi16bw?oc=5",
+      "source_name": "Vietnam.vn",
+      "source_domain": "www.vietnam.vn",
+      "tier": "media",
+      "status": "reported_awaiting_official_confirmation",
+      "published_at": "2026-12-24T13:30:33+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -167,7 +323,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-12-24T12:38:04+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -187,7 +343,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T12:05:36+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -207,7 +363,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T10:32:50+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -227,7 +383,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T09:44:12+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -247,7 +403,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-24T09:06:57+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -271,7 +427,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-24T08:57:49+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -295,7 +451,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T08:57:47+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -315,27 +471,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T08:48:51+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
-      "location_key": null,
-      "location_label": null,
-      "numbers": {
-        "confirmed": null,
-        "suspected": null,
-        "deaths": null
-      },
-      "numbers_reliable": true,
-      "confirmed_by": null
-    },
-    {
-      "id": "3f145e12eccaaa63",
-      "title": "Wissenswertes über das tödliche MERS-CoV-Virus. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGd0Z0hqNkJwT0E0V0RyNFBqOEZvWHlMbm1fV0VBZ1lNT0hkaC05RnZBd1YzOExjNmRxUWpRbFhjdUFESDhJeVRHQ2NneWlmUXdoWDJtUVhYdW85QmdkckZJbjFDSmd4U281X3h1WG91aXBCUF8zUVdsd3VzbEFEd3djQXFvUXVCcHhGbg?oc=5",
-      "source_name": "Vietnam.vn",
-      "source_domain": "www.vietnam.vn",
-      "tier": "media",
-      "status": "reported_awaiting_official_confirmation",
-      "published_at": "2026-12-24T08:21:55+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -355,7 +491,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T06:54:43+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -375,7 +511,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-24T04:29:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -389,6 +525,26 @@
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
         "published_at": "2026-12-21T19:38:00+00:00"
       }
+    },
+    {
+      "id": "8f9ef38aefc2329b",
+      "title": "La Chine enregistre 3 cas de MERS-CoV, le Vietnam met en garde contre le risque d'épidémie - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX1YxaWxUQW5hejlEUWxsRzEzdTVxRGZTXzRoUEVMcWlaOEJqTW5lREc0bGs3dVEyLWZNQVRBVTFMdDhZYnlPQkdmRWlXRlM5N3F1aEJsR1Yxb0lqOGw2aGtlLXVxbmJTOHB3QjhSbnh0RkRYN213WFZFN2V1V1FyR2I4SURzUlRYZDJTa2ZZX2tLSkFRNTZJY3ZUaWJ0cU9lRkZWajVwMmU4Y2dlZ2RUN2IyQ0dlTzAz?oc=5",
+      "source_name": "Laodong.vn",
+      "source_domain": "fr.laodong.vn",
+      "tier": "media",
+      "status": "reported_awaiting_official_confirmation",
+      "published_at": "2026-12-24T04:00:00+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": null,
+      "location_label": null,
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": null
     },
     {
       "id": "2ef9789e940bf06a",
@@ -415,26 +571,6 @@
       }
     },
     {
-      "id": "8f9ef38aefc2329b",
-      "title": "La Chine enregistre 3 cas de MERS-CoV, le Vietnam met en garde contre le risque d'épidémie - Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX1YxaWxUQW5hejlEUWxsRzEzdTVxRGZTXzRoUEVMcWlaOEJqTW5lREc0bGs3dVEyLWZNQVRBVTFMdDhZYnlPQkdmRWlXRlM5N3F1aEJsR1Yxb0lqOGw2aGtlLXVxbmJTOHB3QjhSbnh0RkRYN213WFZFN2V1V1FyR2I4SURzUlRYZDJTa2ZZX2tLSkFRNTZJY3ZUaWJ0cU9lRkZWajVwMmU4Y2dlZ2RUN2IyQ0dlTzAz?oc=5",
-      "source_name": "Laodong.vn",
-      "source_domain": "fr.laodong.vn",
-      "tier": "media",
-      "status": "reported_awaiting_official_confirmation",
-      "published_at": "2026-12-24T04:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
-      "location_key": null,
-      "location_label": null,
-      "numbers": {
-        "confirmed": null,
-        "suspected": null,
-        "deaths": null
-      },
-      "numbers_reliable": true,
-      "confirmed_by": null
-    },
-    {
       "id": "82f49ce298ceb84d",
       "title": "No MERS-CoV cases reported in Viet Nam - en.baochinhphu.vn",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUktQaW5tY0NmemRmVDl5ajQxck9KM1AtRDhJb0IyN0otWDA4S2t3bFNYbmVWLXN3RnZ0eGVMaDlYT1A2YnF0bmxvbjFEczlzV1JubURTU0wyQTlPU0habUxiZ3gzcWhCb3oxbWtNQ1k0WXpZcW00TVFJbWRER29fam5VMUZ0dXVLUEFRU1BjLTY?oc=5",
@@ -443,7 +579,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T03:45:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -463,7 +599,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-24T02:27:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -487,7 +623,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T01:51:26+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -507,7 +643,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-24T00:22:25+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -527,7 +663,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T22:53:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -551,7 +687,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T20:17:19+00:00",
-      "collected_at": "2026-12-24T07:12:33.116457+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -599,7 +735,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T19:27:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -623,7 +759,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T17:17:45+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -647,7 +783,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T16:58:34+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -667,7 +803,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T16:40:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -687,7 +823,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T16:30:01+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "brazil",
       "location_label": "Brasil",
       "numbers": {
@@ -707,7 +843,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T15:34:16+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -731,7 +867,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T15:21:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -751,7 +887,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T15:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -771,7 +907,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T14:13:05+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -791,7 +927,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T14:05:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -815,7 +951,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T13:45:26+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -931,7 +1067,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T12:35:44+00:00",
-      "collected_at": "2026-12-24T07:12:33.116457+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -945,6 +1081,26 @@
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
         "published_at": "2026-12-21T19:38:00+00:00"
       }
+    },
+    {
+      "id": "0f723b8ae91f7abc",
+      "title": "En Chine, trois cas de coronavirus MERS et de nombreuses zones d'ombre - L'Express",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOFc4blF2RzhFTXZkX1oxWDNvVFJfblFVb3Y1MFZsMTAwbnlqeFpiWHBLMEluNnZpY1BLTnZueDBqWExQRm1yYWNRME5vVVBfc01WUktNYmJYczk3emUyQXBaaWJ1d28zUnk0MGUydnFlVzJEOEhORHZZNEd6bjAxZ3V6Q1JUUUQ1SG5HOE9DcGdUcUpDR0gxQlU0Si0zaGxMQW9JVTE5OFBDMXBNVjd0YXJjTElDeE9xUThRWG1GaW1xSW9nUXVJMEdfSmhRbVZD?oc=5",
+      "source_name": "L'Express",
+      "source_domain": "www.lexpress.fr",
+      "tier": "media",
+      "status": "reported_awaiting_official_confirmation",
+      "published_at": "2026-12-23T12:28:33+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": null,
+      "location_label": null,
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": null
     },
     {
       "id": "29c016ade0d872a0",
@@ -979,7 +1135,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T11:30:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1003,7 +1159,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T11:22:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1027,7 +1183,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T10:03:15+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1051,7 +1207,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T09:55:56+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -1071,7 +1227,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T09:39:01+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1095,7 +1251,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T08:43:52+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -1139,7 +1295,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T07:40:31+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1155,15 +1311,15 @@
       }
     },
     {
-      "id": "3244e05fb0b9360e",
-      "title": "Kazakhstan’s health ministry issues key warning over MERS-CoV - jiji press",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMOE9TN3BxWU5CbWE0M2ZLdmg3V2NDQnVsRDJnR0ZJZ2lQM1NvUTJLV2U3LWNTdlljdGZPUDZZMUJWQU5ULVQxeFdGYjJXMHNCbGRuMzM3MnVsZk9yZ3hBT01iNnQ2RVRPdnFsQlNYamw0MVZxd3FyczR2OFRKdw?oc=5",
-      "source_name": "jiji press",
-      "source_domain": "jen.jiji.com",
+      "id": "8376178b2ad8fd24",
+      "title": "Kazakhstan’s health ministry issues key warning over MERS-CoV - Qazinform",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbERFVnZvWkFMcUtSdDR3QXAydDhZOWpOOXZib2VhRUVfNGtqbUNKa25WOE5QZ1NrcU5FMVhmYjhPbHNscFlOeGJIODVVc2pOc2h5N013aWF0QU83LVkyaVRvV295dlZ5dUxTNzBuYlVtd1R1MF9oZkZIbDd6TVctUi1DRXVaU0hVamJiamxrSVRXemZ0c1hJSzhn0gGaAUFVX3lxTFBydzdIME9CX3M4T0JUanhubEZjZmJuYUh1Qzg3SXVybm9DNWdBVVJacEVjeVRRVzhTZlN1RE9sRldGaGViWkpMNlpNS3FqcGt1dE9qTl9MQURFMm1jT2tNNE9abzA4ZVdhYk9oV3liVG1ONkxDekV6SXR6ejMxa1BVeTBnd3cyb3dqRmtNaUxsbWNISjRxRGxtYkE?oc=5",
+      "source_name": "Qazinform",
+      "source_domain": "qazinform.com",
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
-      "published_at": "2026-12-23T06:18:35+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "published_at": "2026-12-23T06:05:44+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "kazakhstan",
       "location_label": "Cazaquistão",
       "numbers": {
@@ -1183,7 +1339,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T03:11:11+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1207,7 +1363,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T02:35:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -1220,14 +1376,14 @@
     },
     {
       "id": "4e3a9cff90a317f2",
-      "title": "Quoteboard: What they’re saying about the mysterious rash of MERS-coronavirus cases in China - Health Exec",
+      "title": "Quoteboard: What they’re saying about the mysterious rash of MERS-coronavirus cases in China - HealthExec",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZV95Y00xRmZqRXN6OUpkdjQyTV9uUFo2UjZ3TTk0Y0J4aXJrTjB4R0ttaG4td25sc2ZfRWZiYjN3MEhQR2ZhOEd0LUExZkRVSGpnbjdVRURlQ3N3LXZ0VlhQbi1ZSGd5V3hOX2xIZ3AzeDNLT0lKQWlsXy1PQmx4VnFn?oc=5",
-      "source_name": "Health Exec",
+      "source_name": "HealthExec",
       "source_domain": "healthexec.com",
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T02:12:34+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1251,7 +1407,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T02:11:53+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -1271,7 +1427,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T02:06:40+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1295,7 +1451,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T02:05:40+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1319,7 +1475,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T02:05:24+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1343,7 +1499,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-23T02:05:06+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -1363,7 +1519,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T01:25:24+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1387,7 +1543,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T01:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -1411,7 +1567,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T00:45:08+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1459,7 +1615,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-23T00:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1483,7 +1639,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T23:04:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1507,7 +1663,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T23:00:51+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1531,7 +1687,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T22:08:56+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -1603,7 +1759,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T21:02:26+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -1627,7 +1783,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T20:33:08+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1651,7 +1807,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T20:20:02+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1675,7 +1831,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T19:23:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1699,7 +1855,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T19:07:16+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1723,7 +1879,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T18:32:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1747,7 +1903,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-22T18:28:57+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -1767,7 +1923,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-22T17:37:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -1787,7 +1943,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T16:43:57+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1811,7 +1967,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T16:30:19+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -1835,7 +1991,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T16:30:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1859,7 +2015,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T16:27:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1883,7 +2039,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T16:16:15+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1907,7 +2063,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T16:11:35+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1931,7 +2087,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-22T15:02:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -1951,7 +2107,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T15:01:55+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -1965,6 +2121,26 @@
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
         "published_at": "2026-12-21T19:38:00+00:00"
       }
+    },
+    {
+      "id": "5630f31e0b420466",
+      "title": "Un mort et deux cas: ce que l'on sait sur la réapparition du MERS-Cov en Chine - tv5monde",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSjQ1Q1dyNHgxQVhISEg4clNRQ1RORTd1MlQ5MVByWUwwNUFsZ2kwVl92cEVpTlo3TUlqa3hMa1BPZU9yZ05IRTVRY2tDUTVnc3hIdDV3OE1rSWRUelgtdEtmNUx3QkgwMGJfUFdZODhBV0Jza25acU5fb0JXM2VNaDFBWVgtNzNZVTVZMkZpSUdGVUNSc1Ntam1Pa2tJMHRTMnZXcmRjY1duT2xZTU1qTC14cTg4WFlZYVFONXBadmFVQ2FtUWEzU3diRQ?oc=5",
+      "source_name": "tv5monde",
+      "source_domain": "information.tv5monde.com",
+      "tier": "media",
+      "status": "reported_awaiting_official_confirmation",
+      "published_at": "2026-12-22T14:11:00+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": null,
+      "location_label": null,
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": null
     },
     {
       "id": "b32c8f89dd6b1a1e",
@@ -1999,7 +2175,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T13:05:22+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2023,7 +2199,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T12:54:51+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -2047,7 +2223,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T12:38:02+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2071,7 +2247,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-22T12:25:58+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2091,7 +2267,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T12:08:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2115,7 +2291,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T11:57:42+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2163,7 +2339,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T10:06:35+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2179,6 +2355,50 @@
       }
     },
     {
+      "id": "da36cb92b0ae9838",
+      "title": "Unexplained MERS Cases in China Prompt Urgent Global Investigation - EMJ",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNajI4Z3ZsLVItY2pFYWN6QWVfb3QxYkxSQWs3NVlxOEVmQXlzVzVLVkJoaHZZa2VJdl9rcW8yN3BfcjJqU2ZfZnVrSUtxRE5jSDRoamthd1d4TG5xV0c2R2JESG12RjhmNTl3b1cyR3FfdG92ZlJueTFfWVROakNlS093LVRmYk1WOVFpN3BlcFV0d3lSQmVJRFBhbWRsOTBPOEx5TVVNTGx5RVVZekRkM2s3U1dPb2VTWFRqa3ROV045Tm1jcTB1YzYzbm8?oc=5",
+      "source_name": "EMJ",
+      "source_domain": "www.emjreviews.com",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-22T10:05:07+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
+    },
+    {
+      "id": "af0b8d58e42fedf3",
+      "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine, selon l'OMS - VIDAL",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFRRZk4zc0lTb2N0RFZFc1prakk5U2w1dE13VzBGQk0zalhKWlQwM2J2UDhEc1VEZ0pGMzhwOTcyTmRXOHhTaVpXR3UyY2FrVTQ3bFBnQkNWRW9kVndWMDNwaWJRYUtRU1lhckt0UDhnTTVnLXUya1MxdVViV2R4OVRfUkxmSlp1TmcxRjJOMFoyTjJ5QlIxbEhpTWhZQ1hSdVNWX3pWT0UzUkpCdFRNWUxaeUtzdW1z?oc=5",
+      "source_name": "VIDAL",
+      "source_domain": "www.vidal.fr",
+      "tier": "media",
+      "status": "reported_awaiting_official_confirmation",
+      "published_at": "2026-12-22T09:14:25+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": null,
+      "location_label": null,
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": null
+    },
+    {
       "id": "23089632ad45c772",
       "title": "Qué es el síndrome respiratorio de Oriente Medio, el nuevo coronavirus que está siendo investigado en China - La Tercera",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNDJBSlVNQkFseHBMaUt3WHp3OHI5bXducmZPUU54dTBJdGxrQjlSTWwwbVhsR1hBdFVYaVdrdFJxcTM1OEs2UjBWMGIwX0tsbDg4OWpBTmlfcDkwTVZSMFg0XzNHY0xfSXJ3RjRlc3I1UU93MldDVDlSTzNtcWlaZWN1bG5SQURoaTZ2QllYV2F0ZXluelpBdVhIVm1OLVB3Vld3OThxYTBpOFBhR3loMWkzZjNaOS1Hdms3NElCdWRKQUt2UkRQUFJQcFlDZkZGbHEzOHVjTVFsSmg5emJadUhEdC1ONG_SAYgCQVVfeXFMUG0yU2d3SXBjM20zV1RzTURPb3NVOHEtRkN0a2xDaWZucG5ES08zOW5oQTVfMkhpSUdYVHZVWEwxUkVzNEJEZEIyV3Nhcy10dHNEeXY3RFZGSDRIOWRVajVTTnczQ2x4TmVLZHNaSnhudWMwLVdNQm9oeGtyZUlBYk9fSHdOUWJKSV9qS1RkWXU1Ym5iaGdvVncySkxFSEVKbjNsa1VGUG9tSmVPUjVQZWRjOXpPc2dCYzlFSkJEX19JWGJ2N3hZZ1MwYlVIR2libGxLSXhEZHFxUWRqM1dMX3FFejlIWTFZTHBMRXA1cEg3ZGlCR0V3bWZzMlI3aXdsQ3MwRmtxaEdD?oc=5",
@@ -2187,7 +2407,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T09:01:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2211,7 +2431,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-22T08:55:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2231,7 +2451,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T08:14:31+00:00",
-      "collected_at": "2026-12-24T07:12:33.116457+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2279,7 +2499,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T07:19:15+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2303,7 +2523,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T04:10:32+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -2327,7 +2547,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T03:56:23+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -2351,7 +2571,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T02:58:13+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2375,7 +2595,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T02:50:06+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2399,7 +2619,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T01:03:26+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2423,7 +2643,31 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-22T00:13:55+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
+    },
+    {
+      "id": "0cf3bc3c025ee4db",
+      "title": "Registran una muerte por MERS-CoV en China: Confirman tres casos del síndrome respiratorio de Oriente Medio - La Razón de México",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX2xDWkVxbUU1UVlWeUNaMEdEcFNUQ1hmQldoeWdUNTZSRndlOUlkQ3ZwZGluRDFNWW05cHRXMklyRExPSWpSWVByWE5YcTU4TWxycWV5YzRRN2ZsY3d2XzhSSmpIUGRsZlBFWjkwYjZueXYzb2dHNEJGSUZZajllTTBTdjZ6VXVlYjB0Z3ZRcW1HQlNid1hCaVJCLThBUzRlRUNFTjRpSW5wM1o5WDQxS1doSHQzMDcyYWlvR2UyY3VKNjc1Y3puQy0zSUxUNlh1NGMtYk5BcU1lMy1tVy1tY19aSdIB_gFBVV95cUxPSDZUZlc2QkRnSkp5Mi0zcFlhVnlLZGpoRUN6bm9DMnZ5UlVoemQxMzQ0U05pLThsQnMxY0VqcVlBQnViNkFJRTBGQk5Eb2Q0bmttTXZSOWxwb2twRnFYMHhqS3d2LWV6Y0U5dVJ2T2xKU0hrN3B0VlNlV3FQQjktelJaUWlpMXB2eG5nOHo1X0VHdHNueUdjRjB4RG1pT0gzd3RBdHJnNldULTFjS1l5czBCZmFleW9yRDNNSXpZajZNWkpYaGFmbU54RUlCdjhIY3FmT0NFZmNjeGszZWpDbzVXRDUyQ0hERGFaRy1laldsbWpfcTk1bU1oZTFzUQ?oc=5",
+      "source_name": "La Razón de México",
+      "source_domain": "www.razon.com.mx",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2463,30 +2707,6 @@
       }
     },
     {
-      "id": "0cf3bc3c025ee4db",
-      "title": "Registran una muerte por MERS-CoV en China: Confirman tres casos del síndrome respiratorio de Oriente Medio - La Razón de México",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX2xDWkVxbUU1UVlWeUNaMEdEcFNUQ1hmQldoeWdUNTZSRndlOUlkQ3ZwZGluRDFNWW05cHRXMklyRExPSWpSWVByWE5YcTU4TWxycWV5YzRRN2ZsY3d2XzhSSmpIUGRsZlBFWjkwYjZueXYzb2dHNEJGSUZZajllTTBTdjZ6VXVlYjB0Z3ZRcW1HQlNid1hCaVJCLThBUzRlRUNFTjRpSW5wM1o5WDQxS1doSHQzMDcyYWlvR2UyY3VKNjc1Y3puQy0zSUxUNlh1NGMtYk5BcU1lMy1tVy1tY19aSdIB_gFBVV95cUxPSDZUZlc2QkRnSkp5Mi0zcFlhVnlLZGpoRUN6bm9DMnZ5UlVoemQxMzQ0U05pLThsQnMxY0VqcVlBQnViNkFJRTBGQk5Eb2Q0bmttTXZSOWxwb2twRnFYMHhqS3d2LWV6Y0U5dVJ2T2xKU0hrN3B0VlNlV3FQQjktelJaUWlpMXB2eG5nOHo1X0VHdHNueUdjRjB4RG1pT0gzd3RBdHJnNldULTFjS1l5czBCZmFleW9yRDNNSXpZajZNWkpYaGFmbU54RUlCdjhIY3FmT0NFZmNjeGszZWpDbzVXRDUyQ0hERGFaRy1laldsbWpfcTk1bU1oZTFzUQ?oc=5",
-      "source_name": "La Razón de México",
-      "source_domain": "www.razon.com.mx",
-      "tier": "media",
-      "status": "confirmed_by_official",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
-      "location_key": "china",
-      "location_label": "China",
-      "numbers": {
-        "confirmed": null,
-        "suspected": null,
-        "deaths": null
-      },
-      "numbers_reliable": true,
-      "confirmed_by": {
-        "source_name": "UN News",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
-        "published_at": "2026-12-21T19:38:00+00:00"
-      }
-    },
-    {
       "id": "9adb42c8e1072232",
       "title": "China confirma tres casos de coronavirus MERS y una muerte sin identificar el origen de los contagios - Diario de Salud",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXFpeVFjV3FsckQ5VzI0SldZWF9QUHlwcGQtUmRSVVY5ZlU2QTViS0ZKMXVNNjJMUk9aMGN4Z2NKWEZaRW5YOFZ3VERVenIwak50Vm5MVFpVOXV4SDZlRTZLM0drc0F4RTRXQ2R0eTE1UDYxcnhueGh3R255LVdLQ1Ezcl9PUksyTlRRMDR5VVVMY0ZlVC0yMWNvQktJNE44Q0hWLV9zVktCbnA3SG1QblFkcmtWdkNER1N2V2QtYl9yYVRVN3BxNmJIQmxRMTNDXy1JR2VSaw?oc=5",
@@ -2495,7 +2715,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T23:38:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2519,7 +2739,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T23:30:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2543,7 +2763,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T23:29:31+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2563,7 +2783,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T22:56:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2587,7 +2807,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T22:20:32+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2611,7 +2831,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T22:02:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2635,7 +2855,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T21:25:41+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2659,7 +2879,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T21:13:56+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2679,7 +2899,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T21:12:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2703,13 +2923,13 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T21:01:54+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
         "confirmed": null,
         "suspected": null,
-        "deaths": null
+        "deaths": 1
       },
       "numbers_reliable": true,
       "confirmed_by": {
@@ -2727,7 +2947,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T20:19:02+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2747,7 +2967,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T20:05:25+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2767,7 +2987,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T19:45:25+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2791,7 +3011,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-12-21T19:38:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2811,7 +3031,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T19:34:22+00:00",
-      "collected_at": "2026-12-24T07:12:33.116457+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2855,7 +3075,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T19:24:30+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2879,7 +3099,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T19:09:42+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2903,7 +3123,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T18:55:45+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2923,7 +3143,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T18:44:18+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -2943,7 +3163,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T18:44:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2967,7 +3187,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T18:35:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -2991,7 +3211,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T18:33:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3015,7 +3235,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T18:23:18+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3039,7 +3259,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T18:21:26+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3063,7 +3283,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T18:19:13+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -3083,7 +3303,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T18:14:52+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3107,7 +3327,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T17:43:41+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3131,7 +3351,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T17:21:51+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3155,7 +3375,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T17:21:24+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -3227,7 +3447,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T17:02:16+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3275,7 +3495,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T16:51:59+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3299,7 +3519,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T16:45:04+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -3319,7 +3539,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T16:39:59+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3343,7 +3563,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T16:16:20+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3367,7 +3587,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-12-21T16:11:59+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3387,7 +3607,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T16:10:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3411,7 +3631,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T16:06:31+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -3459,7 +3679,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T16:05:14+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3483,7 +3703,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T16:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3507,7 +3727,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T15:54:34+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -3527,7 +3747,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T15:49:59+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3599,7 +3819,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T15:16:16+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3623,7 +3843,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T15:15:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3647,7 +3867,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T15:04:34+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3671,7 +3891,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T15:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -3719,7 +3939,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T14:48:44+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -3739,7 +3959,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T14:23:46+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3807,7 +4027,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T13:06:16+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -3851,7 +4071,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T12:31:24+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3923,7 +4143,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T12:16:30+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -3943,7 +4163,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T12:13:35+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -3963,7 +4183,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T12:12:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -3987,7 +4207,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T11:48:17+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4011,7 +4231,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T11:43:08+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4035,7 +4255,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T11:39:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4059,7 +4279,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T11:37:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4083,7 +4303,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T11:33:12+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -4107,7 +4327,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T11:29:34+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4131,7 +4351,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T11:10:11+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -4155,7 +4375,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T11:04:40+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4179,7 +4399,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T10:58:31+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4203,7 +4423,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T10:57:15+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4227,7 +4447,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T10:53:28+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4251,7 +4471,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T10:33:07+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4275,7 +4495,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T10:31:34+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4299,7 +4519,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T10:27:09+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4323,7 +4543,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T10:10:02+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -4335,6 +4555,30 @@
       "confirmed_by": null
     },
     {
+      "id": "ef181157b786f99d",
+      "title": "La OMS confirma la notificación de tres casos de coronavirus MERS en China, con un fallecido - Infosalus",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaHJMSXViV0ttTGZqMTk1TTJUR3kxRjZwWkZNcEhMWFdIQmsyVUlvSlVDdG1LYmZCR1JtcmNPdjN2cERCOTdIUW5icG11YXprMVJJWWlhbzMxUDA1bE82TjlxbmlxaDNIdFVCM2l0Z1lzYUQxbVBUYk11UmM2dUZDTS0yY0oxa3VMZWFLYnUzaXdINTFCMS1lNTJ4LW5xVk9JNDdONXdjUkJfVVltcThGVVhhT0xNZXd6dHFCamlpSTZqWUhVUjdZY09mcGdYSkE?oc=5",
+      "source_name": "Infosalus",
+      "source_domain": "www.infosalus.com",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-21T10:08:27+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
+    },
+    {
       "id": "b79b1c48f8f3721c",
       "title": "China reports 3 MERS coronavirus cases, including 1 death: WHO - Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVBMbVluaXp4b21YOElHNTBDY0Y0YS1SUUt5MjY4UlQ4RzZNel9qdHdPRmZYMHZfZldOU0g1T3JWVjZ4el8yVkxCUGFQZ0FBcXVHYnM2OUhFTUdIOW1zUGVOTnVISnNLQkd4MWFfMElEVFhRODg2Zzk2eWZrdnpWd28xY2lXNXFDOS12MTZwcFNPTEpraWg3TGlNQlNFTnhodURrVThuZw?oc=5",
@@ -4343,7 +4587,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T09:48:34+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4367,7 +4611,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T09:43:11+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4391,7 +4635,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T09:41:14+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4415,7 +4659,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T09:33:31+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4439,7 +4683,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T09:33:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4487,7 +4731,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T09:08:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -4507,7 +4751,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T08:56:36+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -4531,7 +4775,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T08:46:35+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4555,7 +4799,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T08:17:08+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4599,7 +4843,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T08:13:39+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4623,7 +4867,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T08:10:18+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -4647,7 +4891,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T08:10:18+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -4671,7 +4915,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T08:10:18+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -4695,7 +4939,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T07:43:15+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4719,7 +4963,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T06:56:47+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -4763,7 +5007,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T06:51:13+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4787,7 +5031,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T06:05:54+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4811,7 +5055,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T05:35:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4835,7 +5079,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-21T02:27:56+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -4855,7 +5099,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T01:39:54+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4879,7 +5123,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T01:06:10+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4927,7 +5171,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-21T00:09:07+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4951,7 +5195,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-20T22:23:04+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -4975,7 +5219,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-20T20:42:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -4987,6 +5231,30 @@
       "confirmed_by": null
     },
     {
+      "id": "84a94b4a35311962",
+      "title": "WHO meldet drei Infektionen mit MERS-CoV in China - ORF",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE93cmFZcWs5TWJFUkViMi1wajl1eUJwRVZpRDBFNmJVQ2h1OTJIcWVDRmdDT0dEbk1XOXUxcU9aT3gyTDBPN1E?oc=5",
+      "source_name": "ORF",
+      "source_domain": "orf.at",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-20T20:25:47+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
+    },
+    {
       "id": "0e02a07237e02c53",
       "title": "MERS-CoV : trois cas dont un décès signalés en Chine selon l'OMS - Dosya Haber",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3BUb2ZrdHYxY1VOUnJqWTBzeU94YnhPemdJRm1KZ2E5enR6Rmw4VTB6RjFCajJGX2hBMXVhOGtqREpBdGhGZWVxNFR4N2ZoWUM4Vmx5cW53bW9MeWU5MG1fWTZEQm5Ra2lqdlpkamlycXd1V3lIcDZ1U0RUWERzUzV1amVxUDFkTXltNldQYk45b3o1cUZQSkYxWFlodklzZjIxVDcwd2M?oc=5",
@@ -4995,7 +5263,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-20T20:16:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5005,6 +5273,30 @@
       },
       "numbers_reliable": true,
       "confirmed_by": null
+    },
+    {
+      "id": "68fa25fe450a5ca7",
+      "title": "China reporta tres casos de coronavirus MERS y una muerte; OMS investiga el origen de los contagios - El Economista",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbDhrWHAzVHZ0VndrcTF2QWVLZWV6QmhFbTNUMnpRUk9qaERuQmVGbkdtdjRoMy13bVlNZm1pTVZFWDNCMVNEVXQ2N0pCa3ppRTZLaHJhZC1mT1JkX0VYc1lwaE1HV0ZxdEgwSXUxZE1HVGNzdWxlUlpuRUJXbzJsYmdsVkpZa2R2SUFPdzU2SlgzSjg2MERZald0b3pUV0FSNklDclBrU3JIYklMYlFkOGJwbUhRX3dRTXdxX19YcmNBVVZFbWtPM2R6cFBXa3hpcVlLUVdpVXEzb2dxV3FmTy1n0gHnAUFVX3lxTE4tSUtVZXA5VVc0eUJfbm1vMTlIckdLS19XR1RLak84NFcyZG44MUtncDhQYzlyZTh4SXpucXAyc3FLZks4d01xQk9VRURLS29iYWZMRWg3ZkxwSmJieFFoX0lOa3NRN0ZBWGpjeVlndm9BWGRXTE54amk5Tkl1Q0dXVG4ybDdNOTBvUzZKMTFzemgxMThkTEdlRFRVel93LWE4NTdnNFZaMTN3SjRwQzVBWV9wblkzMzlkSkVoNVQtT1NNZl93MmVUMGNRNWZKOGsyZEFMa1RVdkhSOE1NTDJCakVPRzd1WQ?oc=5",
+      "source_name": "El Economista",
+      "source_domain": "www.eleconomista.com.mx",
+      "tier": "media",
+      "status": "confirmed_by_official",
+      "published_at": "2026-12-20T20:13:20+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "location_key": "china",
+      "location_label": "China",
+      "numbers": {
+        "confirmed": null,
+        "suspected": null,
+        "deaths": null
+      },
+      "numbers_reliable": true,
+      "confirmed_by": {
+        "source_name": "UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LOWpMX1gxend4UTNUNWVnSVk1bzhHSTZNSm5DSld0RUNxUWFIYVVkdmQ0RjhYMi1xdm53em56WUZjNklQOUdiemxIRWItWGtWY2NrQUhMVQ?oc=5",
+        "published_at": "2026-12-21T19:38:00+00:00"
+      }
     },
     {
       "id": "51bb4cb776f69137",
@@ -5035,7 +5327,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-20T18:59:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -5059,7 +5351,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-20T18:27:33+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -5083,7 +5375,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-20T17:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5103,7 +5395,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-12-20T16:27:18+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -5123,7 +5415,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-20T08:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -5147,7 +5439,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-20T00:25:38+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "china",
       "location_label": "China",
       "numbers": {
@@ -5239,7 +5531,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-12-18T14:31:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -5263,7 +5555,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-12-18T11:12:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5303,7 +5595,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-12-14T08:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5323,7 +5615,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-11-18T08:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5343,7 +5635,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-11-17T08:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "qatar",
       "location_label": "Catar",
       "numbers": {
@@ -5367,7 +5659,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-11-14T08:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "qatar",
       "location_label": "Catar",
       "numbers": {
@@ -5391,7 +5683,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-11-14T08:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "qatar",
       "location_label": "Catar",
       "numbers": {
@@ -5415,7 +5707,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-11-13T19:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "qatar",
       "location_label": "Catar",
       "numbers": {
@@ -5435,7 +5727,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-10-30T22:37:53+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5475,7 +5767,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-10-18T07:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5495,7 +5787,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-10-18T07:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "saudi-arabia",
       "location_label": "Arábia Saudita",
       "numbers": {
@@ -5519,7 +5811,7 @@
       "tier": "media",
       "status": "confirmed_by_official",
       "published_at": "2026-10-18T07:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "saudi-arabia",
       "location_label": "Arábia Saudita",
       "numbers": {
@@ -5543,7 +5835,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-10-15T16:00:00+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": "saudi-arabia",
       "location_label": "Arábia Saudita",
       "numbers": {
@@ -5563,7 +5855,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-10-02T16:00:46+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5583,7 +5875,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-09-04T15:03:17+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5603,7 +5895,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-08-20T18:59:20+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5623,7 +5915,7 @@
       "tier": "media",
       "status": "reported_awaiting_official_confirmation",
       "published_at": "2026-08-20T08:04:26+00:00",
-      "collected_at": "2026-12-24T15:00:31.532481+00:00",
+      "collected_at": "2026-12-24T20:48:40.679755+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
