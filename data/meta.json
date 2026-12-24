@@ -1,5 +1,5 @@
 {
-  "last_collection_at": "2026-12-24T00:43:53.860948+00:00",
+  "last_collection_at": "2026-12-24T07:12:33.116457+00:00",
   "status": "ok",
   "sources": [
     {
@@ -23,13 +23,13 @@
     {
       "source": "Google News (pt)",
       "ok": true,
-      "signals_found": 43,
+      "signals_found": 46,
       "error": null
     },
     {
       "source": "Google News (en)",
       "ok": true,
-      "signals_found": 73,
+      "signals_found": 74,
       "error": null
     },
     {
@@ -41,17 +41,17 @@
     {
       "source": "Google News (de)",
       "ok": true,
-      "signals_found": 31,
+      "signals_found": 33,
       "error": null
     },
     {
       "source": "Google News (fr)",
       "ok": true,
-      "signals_found": 46,
+      "signals_found": 55,
       "error": null
     }
   ],
-  "signals_total": 220,
+  "signals_total": 235,
   "signals_official": 10,
-  "signals_media": 210
+  "signals_media": 225
 }
