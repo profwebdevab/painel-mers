@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:48:40.679755+00:00",
+  "generated_at": "2026-12-25T01:10:49.723313+00:00",
   "note": "Sinais de imprensa e informes oficiais, sempre separados. Ausência de número = sem relato confiável, nunca zero. Números de mídia não entram nos totais oficiais.",
   "signals": [
     {
@@ -5395,7 +5395,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-12-20T16:27:18+00:00",
-      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "collected_at": "2026-12-25T01:10:49.723313+00:00",
       "location_key": "urumqi-cn",
       "location_label": "Urumqi, Xinjiang, China",
       "numbers": {
@@ -5707,7 +5707,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-11-13T19:00:00+00:00",
-      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "collected_at": "2026-12-25T01:10:49.723313+00:00",
       "location_key": "qatar",
       "location_label": "Catar",
       "numbers": {
@@ -5835,7 +5835,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-10-15T16:00:00+00:00",
-      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "collected_at": "2026-12-25T01:10:49.723313+00:00",
       "location_key": "saudi-arabia",
       "location_label": "Arábia Saudita",
       "numbers": {
@@ -5855,7 +5855,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-10-02T16:00:46+00:00",
-      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "collected_at": "2026-12-25T01:10:49.723313+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
@@ -5875,7 +5875,7 @@
       "tier": "official",
       "status": "official",
       "published_at": "2026-09-04T15:03:17+00:00",
-      "collected_at": "2026-12-24T20:48:40.679755+00:00",
+      "collected_at": "2026-12-25T01:10:49.723313+00:00",
       "location_key": null,
       "location_label": null,
       "numbers": {
