@@ -1,6 +1,6 @@
 {
-  "last_collection_at": "2026-12-25T01:10:49.723313+00:00",
-  "status": "partial",
+  "last_collection_at": "2026-12-25T07:58:05.236859+00:00",
+  "status": "ok",
   "sources": [
     {
       "source": "OMS — Disease Outbreak News (API OData)",
@@ -22,36 +22,36 @@
     },
     {
       "source": "Google News (pt)",
-      "ok": false,
-      "signals_found": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "signals_found": 57,
+      "error": null
     },
     {
       "source": "Google News (en)",
-      "ok": false,
-      "signals_found": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "signals_found": 76,
+      "error": null
     },
     {
       "source": "Google News (es)",
-      "ok": false,
-      "signals_found": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "signals_found": 97,
+      "error": null
     },
     {
       "source": "Google News (de)",
-      "ok": false,
-      "signals_found": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "signals_found": 35,
+      "error": null
     },
     {
       "source": "Google News (fr)",
-      "ok": false,
-      "signals_found": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "signals_found": 60,
+      "error": null
     }
   ],
-  "signals_total": 260,
+  "signals_total": 273,
   "signals_official": 11,
-  "signals_media": 249
+  "signals_media": 262
 }
