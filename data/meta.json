@@ -1,5 +1,5 @@
 {
-  "last_collection_at": "2026-12-26T15:09:25.389140+00:00",
+  "last_collection_at": "2026-12-26T19:37:03.417059+00:00",
   "status": "ok",
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "source": "Google News (pt)",
       "ok": true,
-      "signals_found": 69,
+      "signals_found": 72,
       "error": null
     },
     {
@@ -41,7 +41,7 @@
     {
       "source": "Google News (de)",
       "ok": true,
-      "signals_found": 40,
+      "signals_found": 42,
       "error": null
     },
     {
@@ -52,6 +52,6 @@
     }
   ],
   "signals_total": 300,
-  "signals_official": 8,
-  "signals_media": 292
+  "signals_official": 7,
+  "signals_media": 293
 }
