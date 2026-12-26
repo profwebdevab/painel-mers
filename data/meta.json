@@ -1,6 +1,6 @@
 {
-  "last_collection_at": "2026-12-26T08:24:52.041759+00:00",
-  "status": "partial",
+  "last_collection_at": "2026-12-26T15:09:25.389140+00:00",
+  "status": "ok",
   "sources": [
     {
       "source": "OMS — Disease Outbreak News (API OData)",
@@ -22,32 +22,32 @@
     },
     {
       "source": "Google News (pt)",
-      "ok": false,
-      "signals_found": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "signals_found": 69,
+      "error": null
     },
     {
       "source": "Google News (en)",
       "ok": true,
-      "signals_found": 81,
+      "signals_found": 79,
       "error": null
     },
     {
       "source": "Google News (es)",
       "ok": true,
-      "signals_found": 97,
+      "signals_found": 98,
       "error": null
     },
     {
       "source": "Google News (de)",
       "ok": true,
-      "signals_found": 41,
+      "signals_found": 40,
       "error": null
     },
     {
       "source": "Google News (fr)",
       "ok": true,
-      "signals_found": 76,
+      "signals_found": 74,
       "error": null
     }
   ],
