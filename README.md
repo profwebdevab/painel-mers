@@ -12,7 +12,7 @@ Cada número da página tem fonte e data ao lado, com link.
 
 - **Surtos atuais acompanhados (oficial):** somente casos confirmados por informe
   oficial. Baseline curado até "20/12/2026": Urumqi, China (3 confirmados, 1 morte,
-  367 contatos), Arábia Saudita em 2026 (8 confirmados, 1 morte) e Catar em 2026
+  367 contatos), Arábia Saudita em 2026 (9 confirmados, 2 mortes) e Catar em 2026
   (2 confirmados, 0 mortes relatadas no informe).
 - **Sinais recentes:** coleta automática de feeds da OMS (Disease Outbreak News),
   do ECDC e de notícias em português, inglês, espanhol, alemão e francês.

@@ -106,6 +106,7 @@
   </div>
 </header>
 
+<div id="baseline-alert"></div>
 <div class="kpis" id="kpis" aria-label="Totais principais"></div>
 
 <main>
@@ -277,6 +278,22 @@ function srcLine(name, url, dateIso) {
 var state = { official: null, signals: [], meta: null, map: null,
               histLayer: null, signalFilter: "all" };
 
+
+function renderBaselineAlert() {
+  var el = document.getElementById("baseline-alert");
+  var newer = (state.signals || []).filter(function (x) {
+    return x.tier === "official" && x.published_at &&
+      x.published_at.slice(0, 10) > state.official.baseline_date &&
+      x.numbers && (x.numbers.confirmed != null || x.numbers.deaths != null);
+  });
+  el.innerHTML = newer.length
+    ? '<p class="disclaimer">Informe oficial mais recente que o baseline (' +
+      fmtDate(state.official.baseline_date) + ') detectado na coleta: ' +
+      newer.map(function (x) { return esc(x.title); }).join("; ") +
+      ". Números principais aguardam curadoria com fonte e data.</p>"
+    : "";
+}
+
 function renderKpis() {
   var o = state.official;
   var current = o.current_outbreaks;
@@ -296,6 +313,16 @@ function renderKpis() {
     fmtNum(urumqi.contacts_completed_observation) + " concluíram 14 dias até " +
     fmtDate(urumqi.contacts_completed_as_of) + ", sem casos secundários)</div>" +
     '<div class="src">' + srcLine(urumqi.source_name, urumqi.source_url, urumqi.source_date) + "</div></div>";
+  var waiting = (state.signals || []).filter(function (x) {
+    return x.status === "reported_awaiting_official_confirmation"; });
+  var suspectedReports = waiting.filter(function (x) {
+    return x.numbers && x.numbers.suspected != null; });
+  html += '<div class="kpi orange"><div class="value">' +
+    (suspectedReports.length ? fmtNum(suspectedReports.length) : "sem relato") + '</div>' +
+    '<div class="label">Relatos de suspeitos aguardando confirmação oficial ' +
+    '(relatos, não casos; ' + fmtNum(waiting.length) +
+    ' relatos no total aguardando confirmação)</div>' +
+    '<div class="src">imprensa, nunca somado aos confirmados</div></div>';
   html += '<div class="kpi hist"><div class="value">' + fmtNum(hist.cases) + " / " +
     fmtNum(hist.deaths) + '</div>' +
     '<div class="label">Histórico desde 2012: casos / mortes em ' + hist.countries +
@@ -407,7 +434,8 @@ function renderMap() {
       ctx.fillStyle = "rgba(255,77,77,0.75)"; ctx.fill();
       ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.6; ctx.stroke();
       ctx.fillStyle = "#e8eef4"; ctx.font = "bold 15px system-ui";
-      ctx.fillText(x.label.split(" (")[0], q[0] + 13, q[1] + 5);
+      var dx = x.id === "qatar-2026" ? -118 : 13, dy = x.id === "qatar-2026" ? 22 : 5;
+      ctx.fillText(x.label.split(" (")[0], q[0] + dx, q[1] + dy);
     });
   }
   state.map = { setView: function (latlng, zoom) {
@@ -653,6 +681,7 @@ Promise.allSettled([
         esc(s.name) + "</a> (" + fmtDate(s.date) + ")";
     }).join(" · ");
 
+  renderBaselineAlert();
   renderKpis();
   renderOutbreaks();
   renderCountries();
