@@ -434,7 +434,7 @@ function renderMap() {
       ctx.fillStyle = "rgba(255,77,77,0.75)"; ctx.fill();
       ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.6; ctx.stroke();
       ctx.fillStyle = "#e8eef4"; ctx.font = "bold 15px system-ui";
-      var dx = x.id === "qatar-2026" ? -118 : 13, dy = x.id === "qatar-2026" ? 22 : 5;
+      var dx = x.id === "qatar-2026" ? -118 : (x.id === "saudi-arabia-2026" ? 22 : 13), dy = x.id === "qatar-2026" ? 22 : 5;
       ctx.fillText(x.label.split(" (")[0], q[0] + dx, q[1] + dy);
     });
   }
