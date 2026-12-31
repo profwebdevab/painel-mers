@@ -1,11 +1,11 @@
 {
-  "last_collection_at": "2026-12-31T03:30:11.801609+00:00",
+  "last_collection_at": "2026-12-31T12:00:39.124744+00:00",
   "status": "ok",
   "sources": [
     {
       "source": "OMS — Disease Outbreak News (API OData)",
       "ok": true,
-      "signals_found": 3,
+      "signals_found": 4,
       "error": null
     },
     {
@@ -41,17 +41,17 @@
     {
       "source": "Google News (de)",
       "ok": true,
-      "signals_found": 34,
+      "signals_found": 33,
       "error": null
     },
     {
       "source": "Google News (fr)",
       "ok": true,
-      "signals_found": 71,
+      "signals_found": 66,
       "error": null
     }
   ],
   "signals_total": 300,
-  "signals_official": 2,
-  "signals_media": 298
+  "signals_official": 3,
+  "signals_media": 297
 }
